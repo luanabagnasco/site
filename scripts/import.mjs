@@ -7,9 +7,9 @@
 // con nome uguale all'id dell'asset (es. 4a855361a0a5aff570c24bdac006c433.jpg).
 //
 // Regole:
-// - entra solo ciò che è «ready» (nuovo o modificato e riapprovato da Luana);
+// - entra ciò che è «ready» (mai pubblicato) o «modified» (già online, con modifiche);
 // - ciò che è «withdraw» viene tolto dal sito;
-// - «published» e «modified» non si toccano: nella repo resta l'ultima versione approvata;
+// - «draft» e «published» non si toccano: nella repo resta l'ultima versione approvata;
 // - le immagini vengono ricodificate senza metadati (EXIF, GPS) e con l'orientamento applicato.
 
 import { readFile, writeFile, mkdir, rm, readdir } from 'node:fs/promises';
@@ -27,6 +27,7 @@ const ROOT = new URL('../src/content/', import.meta.url).pathname;
 const data = JSON.parse(await readFile(exportPath, 'utf8'));
 const files = await readdir(imagesDir);
 const report = [];
+const PUBLISH = new Set(['ready', 'modified']);
 
 /** Trova il file di un asset e lo scrive in `dest` senza metadati. Restituisce il nome del file. */
 async function copyImage(assetId, dest, name) {
@@ -61,7 +62,7 @@ for (const [id, c] of Object.entries(data.cycles ?? {})) {
 for (const [id, s] of Object.entries(data.series ?? {})) {
   const dir = join(ROOT, 'series', id);
   if (s.status === 'withdraw') { await rm(dir, { recursive: true, force: true }); report.push(`ritirata: serie ${id}`); continue; }
-  if (s.status !== 'ready') continue;
+  if (!PUBLISH.has(s.status)) continue;
   await fresh(dir);
   const works = [];
   for (const w of s.works ?? []) {
@@ -103,7 +104,7 @@ for (const [id, s] of Object.entries(data.series ?? {})) {
 for (const [id, p] of Object.entries(data.pages ?? {})) {
   const dir = join(ROOT, 'projects', id);
   if (p.status === 'withdraw') { await rm(dir, { recursive: true, force: true }); report.push(`ritirato: progetto ${id}`); continue; }
-  if (p.status !== 'ready') continue;
+  if (!PUBLISH.has(p.status)) continue;
   await fresh(dir);
   const images = [];
   for (const [i, im] of (p.images ?? []).entries()) {
@@ -127,7 +128,7 @@ await mkdir(join(ROOT, 'texts'), { recursive: true });
 for (const [id, t] of Object.entries(data.texts ?? {})) {
   const path = join(ROOT, 'texts', `${id}.md`);
   if (t.status === 'withdraw') { await rm(path, { force: true }); report.push(`ritirato: testo ${id}`); continue; }
-  if (t.status !== 'ready') continue;
+  if (!PUBLISH.has(t.status)) continue;
   // Frontmatter in YAML con valori in formato JSON (sottoinsieme valido di YAML).
   const fm = {
     title: clean(t.title), year: t.year, tags: t.tags ?? [], epigraph: clean(t.epigraph),
@@ -140,7 +141,7 @@ for (const [id, t] of Object.entries(data.texts ?? {})) {
 
 // ---------- About ----------
 const about = data.about?.main;
-if (about?.status === 'ready') {
+if (PUBLISH.has(about?.status)) {
   await mkdir(join(ROOT, 'about'), { recursive: true });
   const rows = (list, keys) => (list ?? []).map((r) => Object.fromEntries(keys.map((k) => [k, k === 'year' ? r[k] : clean(r[k])])));
   await writeFile(join(ROOT, 'about', 'about.json'), json({
@@ -157,4 +158,4 @@ if (about?.status === 'ready') {
   console.warn('Attenzione: About non è ancora pubblicata.');
 }
 
-console.log(report.length ? report.join('\n') : 'Niente da importare: nessun contenuto «ready» o «withdraw».');
+console.log(report.length ? report.join('\n') : 'Niente da importare: nessun contenuto «ready», «modified» o «withdraw».');
