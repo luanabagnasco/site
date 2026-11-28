@@ -1,0 +1,52 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { award, byYear, bareUrl, citation, exhibition, inline, paragraphs } from '../lib/format';
+
+const entry = await getEntry('about', 'about');
+if (!entry) throw new Error('Manca src/content/about/about.json');
+const a = entry.data;
+const first = paragraphs(a.bio)[0]?.replace(/\*/g, '');
+---
+<Base title="About" description={first} active="About">
+  <div class="two-col">
+    <div class="bio">
+      <h1>About</h1>
+      {paragraphs(a.bio).map((p) => <p set:html={inline(p)} />)}
+    </div>
+    <aside class="aside" aria-label="Contact">
+      <p class="lbl">CONTACT</p>
+      <a class="main" href={`mailto:${a.email}`}>{a.email}</a>
+      <a class="sub" href={a.instagram} target="_blank" rel="noopener">Instagram</a>
+    </aside>
+  </div>
+  <div class="cv">
+    {a.exhibitions.length > 0 && (
+      <section aria-labelledby="h-exhibitions">
+        <h2 id="h-exhibitions">EXHIBITIONS</h2>
+        <ol>{byYear(a.exhibitions).map(({ row, showYear }) => (
+          <li class={showYear ? 'new-year' : undefined}><span class="yr">{showYear ? row.year : ''}</span><span set:html={exhibition(row)} /></li>
+        ))}</ol>
+      </section>
+    )}
+    {a.awards.length > 0 && (
+      <section aria-labelledby="h-awards">
+        <h2 id="h-awards">AWARDS</h2>
+        <ol>{byYear(a.awards).map(({ row, showYear }) => (
+          <li class={showYear ? 'new-year' : undefined}><span class="yr">{showYear ? row.year : ''}</span><span set:html={award(row)} /></li>
+        ))}</ol>
+      </section>
+    )}
+    {a.publications.length > 0 && (
+      <section aria-labelledby="h-publications">
+        <h2 id="h-publications">PUBLICATIONS</h2>
+        <ol>{byYear(a.publications).map(({ row, showYear }) => (
+          <li class={showYear ? 'new-year' : undefined}>
+            <span class="yr">{showYear ? row.year : ''}</span>
+            <span><Fragment set:html={citation(row.citation)} />{row.url && <>{' '}<a href={row.url} rel="noopener">{bareUrl(row.url)}</a></>}</span>
+          </li>
+        ))}</ol>
+      </section>
+    )}
+  </div>
+</Base>

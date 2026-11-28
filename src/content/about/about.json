@@ -1,0 +1,94 @@
+{
+  "bio": "Luana Bagnasco (b. 1975) is an Italian artist and researcher living and working in Chiasso, Switzerland. Coming from a background in computer science, she applies system-driven logic and algorithmic structures to her visual practice. Her work spans computational photography, digital media, and algorithmic processes, all grounded in a published theoretical framework.\n\nAt the core of her practice is light—both visible and unseen—conceived as a medium of perception, a physical vector, and a carrier of information. Through this lens, Bagnasco explores entropy and thermodynamics, positioning universal disorder as a shared human condition and the artistic act as a temporary construction of order against inevitable decay.\n\nDriven by a strict set of rule-based parameters, each series integrates photography, computational workflows, and the physical behavior of light into a unified system. Within this framework, the work emerges through the interaction between deterministic rules and artistic choices.\n\nShe exhibits in international shows and collaborates with independent curatorial groups.",
+  "email": "info@luanabagnasco.ch",
+  "instagram": "https://www.instagram.com/luanabagnascoart",
+  "status": "published",
+  "exhibitions": [
+    {
+      "year": 2026,
+      "title": "DELTA Matter",
+      "type": "group show",
+      "venue": "Spazio Milesi",
+      "city": "Milan"
+    },
+    {
+      "year": 2026,
+      "title": "Presenze/Risonanze",
+      "type": "group show",
+      "venue": "MAC Gallery",
+      "city": "Milan"
+    },
+    {
+      "year": 2026,
+      "title": "Metafore di Altrove",
+      "type": "group show",
+      "venue": "VisioniAltre Gallery",
+      "city": "Venice"
+    },
+    {
+      "year": 2026,
+      "title": "YouNique Boutique Fair of Arts",
+      "type": "fair",
+      "venue": "Villa Ciani",
+      "city": "Lugano"
+    },
+    {
+      "year": 2026,
+      "title": "Magenta Contemporanea",
+      "type": "group show",
+      "venue": "Galleria degli Artisti",
+      "city": "Milan"
+    },
+    {
+      "year": 2026,
+      "title": "SEGNI/SIGNS",
+      "type": "three-person show",
+      "venue": "MAC Gallery",
+      "city": "Milan"
+    },
+    {
+      "year": 2025,
+      "title": "Frammenti di Luce",
+      "type": "group show",
+      "venue": "MAC Gallery",
+      "city": "Milan"
+    },
+    {
+      "year": 2025,
+      "title": "Sogno e Realtà",
+      "type": "group show",
+      "venue": "MAC Gallery",
+      "city": "Milan"
+    }
+  ],
+  "awards": [
+    {
+      "year": 2025,
+      "award": "URBAN Photo Awards",
+      "city": "Trieste",
+      "result": "Semifinalist",
+      "work": "Manarola"
+    },
+    {
+      "year": 2025,
+      "award": "URBAN Photo Awards",
+      "city": "Trieste",
+      "result": "Selected",
+      "work": "Campo dei Miracoli"
+    },
+    {
+      "year": 2025,
+      "award": "URBAN Photo Awards",
+      "city": "Trieste",
+      "result": "Selected",
+      "work": "Venezia Santa Lucia"
+    }
+  ],
+  "publications": [
+    {
+      "year": 2025,
+      "citation": "Bagnasco, L. *The Architecture of a Choice: A Framework for Order Against Chaos in Artistic Practice.* Zenodo.",
+      "url": "https://doi.org/10.5281/zenodo.17507953"
+    }
+  ]
+}

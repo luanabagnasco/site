@@ -1,0 +1,32 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { bareUrl, firstSentence, inline } from '../../lib/format';
+
+export const getStaticPaths = (async () => {
+  const texts = await getCollection('texts');
+  return texts.map((entry) => ({ params: { text: entry.id }, props: { entry } }));
+}) satisfies GetStaticPaths;
+
+interface Props { entry: CollectionEntry<'texts'> }
+const { entry } = Astro.props;
+const t = entry.data;
+const { Content } = await render(entry);
+---
+<Base title={t.title} description={t.summary || firstSentence(entry.body ?? '')} active="Research">
+  <article class="article">
+    <header class="top">
+      <p class="lbl"><a href="/research/">RESEARCH</a> / {t.year}</p>
+      <h1>{t.title}</h1>
+      {t.epigraph && (
+        <blockquote>
+          <p><em set:html={`“${inline(t.epigraph)}”`} /></p>
+          {t.epigraph_author && <p>— {t.epigraph_author}</p>}
+        </blockquote>
+      )}
+    </header>
+    <div class="text"><Content /></div>
+    {t.link && <p class="lbl"><a href={t.link} rel="noopener">{bareUrl(t.link)}</a></p>}
+  </article>
+</Base>
