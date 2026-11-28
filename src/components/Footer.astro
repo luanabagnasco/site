@@ -1,10 +1,16 @@
 ---
+import { getEntry } from 'astro:content';
 import { SITE } from '../lib/site';
+
+// L'email viene da About (compilatore): una sola fonte per tutto il sito.
+const about = await getEntry('about', 'about');
+if (!about) throw new Error('Manca src/content/about/about.json');
+const { email } = about.data;
 ---
 <footer class="site-footer">
   <p>{SITE.copyright}</p>
   <p class="links">
-    <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+    <a href={`mailto:${email}`}>{email}</a>
     <a href={SITE.instagram} target="_blank" rel="noopener">Instagram</a>
   </p>
 </footer>
