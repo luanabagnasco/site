@@ -4,8 +4,8 @@ Sito vetrina di Luana Bagnasco. Statico, generato con [Astro](https://astro.buil
 
 ## Come cambia il sito
 
-1. Luana compila i contenuti nel **compilatore** (artifact privato su Claude) e segna come `ready` ciò che vuole pubblicare.
-2. Claude esporta i contenuti, esegue `npm run import`, verifica e apre una **pull request**. Cloudflare crea un'anteprima della PR.
+1. Luana compila i contenuti nel **compilatore** (artifact privato su Claude). Entra nella pubblicazione ciò che è `ready` (nuovo) o `modified` (già online e modificato); `withdraw` viene tolto.
+2. Luana avvia l'attività programmata **«Pubblica il sito»** con *Run now*: Claude legge il compilatore, esegue `npm run import`, verifica e apre una **pull request**. Cloudflare crea un'anteprima della PR.
 3. Luana approva con il **merge**: Cloudflare pubblica il sito.
 
 Nella repo c'è sempre e solo l'ultima versione approvata.
