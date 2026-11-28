@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Cover from '../components/Cover.astro';
+
+const byOrder = <T extends { data: { order: number } }>(a: T, b: T) => a.data.order - b.data.order;
+const series = (await getCollection('series')).sort(byOrder);
+const cycles = (await getCollection('cycles')).sort(byOrder);
+
+// Prima i cicli (solo quelli con serie pubblicate), poi le serie autonome.
+const groups = cycles
+  .map((c) => ({ cycle: c, items: series.filter((s) => s.data.cycle === c.id) }))
+  .filter((g) => g.items.length > 0);
+const known = new Set(groups.map((g) => g.cycle.id));
+const standalone = series.filter((s) => !known.has(s.data.cycle));
+let first = true;
+const eager = () => { const e = first; first = false; return e; };
+---
+<Base active="Work">
+  <h1>Work</h1>
+  {groups.map(({ cycle, items }) => (
+    <section class="cycle" aria-labelledby={`c-${cycle.id}`}>
+      <div class="cycle-head">
+        <h2 class="lbl" id={`c-${cycle.id}`}>{cycle.data.title.toUpperCase()}</h2>
+        {cycle.data.tagline && <p class="tagline">{cycle.data.tagline}</p>}
+      </div>
+      <ul class="covers">{items.map((s) => <Cover series={s} eager={eager()} />)}</ul>
+    </section>
+  ))}
+  {standalone.length > 0 && (
+    <section class="cycle" aria-labelledby="c-series">
+      <h2 class="lbl" id="c-series">SERIES</h2>
+      <ul class="covers">{standalone.map((s) => <Cover series={s} eager={eager()} />)}</ul>
+    </section>
+  )}
+</Base>

@@ -1,0 +1,92 @@
+{
+  "title": "A Common Year",
+  "cycle": "",
+  "order": 1,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Algorithmic sampling of a phone camera roll",
+  "medium": "Archival pigment print",
+  "formats": [
+    {
+      "width": 50,
+      "height": 66.7,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 2 AP",
+  "works_total": 12,
+  "tagline": "Every photograph of one year, reduced to a few real pixels, month by month.",
+  "description": "In 2026 my phone kept nearly seven thousand photographs: skies, water, screenshots, work meetings, the same thing taken twenty times in a row and never looked at again. I took all of them, without choosing, and from each one I kept only a few pixels, picked at random, real, in their original colour.\n\nEvery photograph takes the same space as the others in its month and becomes a thin band, in the order it was taken. A month becomes a panel, and the year becomes twelve panels joined into a single strip.\n\nWhat remains is the colour of ordinary days, grey, beige, brown, crossed now and then by a blue or a red that nobody chose and that sits exactly where it happened. Where I kept photographing something, the bands close into a block; where I photographed little, they widen.\n\n*A Common Year* is an ordinary year of an ordinary person. The calendar calls it that too: a common year, three hundred and sixty-five days.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "a-common-year-january",
+      "title": "A Common Year — January",
+      "year": null,
+      "image": "./a-common-year-january.jpg",
+      "alt": "Dense horizontal bands of grey and khaki, a dark olive block in the upper third, thin orange, pink and blue lines",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "a-common-year-february",
+      "title": "A Common Year — February",
+      "year": null,
+      "image": "./a-common-year-february.jpg",
+      "alt": "Wide horizontal bands of grey, beige and brown, a black band at mid-height, a few thin white lines",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "a-common-year-march",
+      "title": "A Common Year — March",
+      "year": null,
+      "image": "./a-common-year-march.jpg",
+      "alt": "Horizontal bands of grey and brown crossed by a bright blue band, an ochre band and a green band lower down",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "a-common-year-april",
+      "title": "A Common Year — April",
+      "year": null,
+      "image": "./a-common-year-april.jpg",
+      "alt": "A broad blue field in the upper half, an orange band and a thin red line, fine grey bands below",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "a-common-year-august",
+      "title": "A Common Year — August",
+      "year": null,
+      "image": "./a-common-year-august.jpg",
+      "alt": "Muted bands of brown and grey, a single coral line, white and dark lines near the bottom",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "a-common-year-september",
+      "title": "A Common Year — September",
+      "year": null,
+      "image": "./a-common-year-september.jpg",
+      "alt": "Bands of grey, pink and blue, a green band in the lower half, thin white lines in the upper part",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Bora",
+  "cycle": "",
+  "order": 8,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "Molo Audace, Trieste",
+  "technique": "Digital photography, post-production",
+  "medium": "Fine art print mounted on Dibond",
+  "formats": [
+    {
+      "width": 30,
+      "height": 40,
+      "unit": "cm"
+    },
+    {
+      "width": 60,
+      "height": 80,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 1 AP",
+  "works_total": 9,
+  "tagline": "A compass rose on a windless day, and the wind that light invented.",
+  "description": "At the end of the Molo Audace in Trieste there is a bronze compass rose. I photographed it in September, on an afternoon of full sun, when nothing moved: an instrument made for the winds, in the one hour the wind was missing.\n\nI came closer until all that was left of the rose was white stone, warm metal and light. Then I worked that light until the heat of the afternoon turned green, blue and cyan, and the white of the stone became a full black. The shapes stretched, lost their edges and began to move.\n\nBora is the wind of Trieste. On the sailors' compass rose the north-east was called Greco, or Bora. In these images it is the wind that was not there that day, and that the light invented: a current made only of the light that describes it.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "bora-1",
+      "title": "Bora #1",
+      "year": null,
+      "image": "./bora-1.jpg",
+      "alt": "Soft fields of green, turquoise and black meeting at the centre, with no edges",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "bora-2",
+      "title": "Bora #2",
+      "year": null,
+      "image": "./bora-2.jpg",
+      "alt": "A deep blue field fading from bright cyan at the top to near black at the bottom",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "bora-3",
+      "title": "Bora #3",
+      "year": null,
+      "image": "./bora-3.jpg",
+      "alt": "A wide arc of yellow-green curving over a black void",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "bora-5",
+      "title": "Bora #5",
+      "year": null,
+      "image": "./bora-5.jpg",
+      "alt": "A pale green diagonal band above a black mass, with a grainy luminous shape at lower right",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "bora-7",
+      "title": "Bora #7",
+      "year": null,
+      "image": "./bora-7.jpg",
+      "alt": "A column of ochre and gold light rising over a dark rust-brown ground",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "bora-8",
+      "title": "Bora #8",
+      "year": null,
+      "image": "./bora-8.jpg",
+      "alt": "An arc of cyan light with a violet halo closing around a large black shape",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { Picture, getImage } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import { formats, years } from '../../../lib/format';
+
+export const getStaticPaths = (async () => {
+  const series = await getCollection('series');
+  return series.flatMap((entry) =>
+    entry.data.works.map((_, index) => ({ params: { series: entry.id, work: entry.data.works[index].key }, props: { entry, index } })),
+  );
+}) satisfies GetStaticPaths;
+
+interface Props { entry: CollectionEntry<'series'>; index: number }
+const { entry, index } = Astro.props;
+const s = entry.data;
+const w = s.works[index];
+const prev = s.works[index - 1];
+const next = s.works[index + 1];
+const base = `/work/${entry.id}/`;
+const og = await getImage({ src: w.image, width: 1200, format: 'jpg' });
+---
+<Base title={`${w.title} — ${s.title}`} description={w.alt || s.tagline || undefined} active="Work" image={og.src}>
+  <nav class="crumb" aria-label="Breadcrumb">
+    <span><a href="/">WORK</a> / <a href={base}>{s.title.toUpperCase()}</a> /</span>
+    <span>{index + 1} / {s.works.length}</span>
+  </nav>
+  <figure class="work">
+    <Picture src={w.image} alt={w.alt} formats={['avif', 'webp']} widths={[800, 1200, 1600, 2000]} sizes="(max-width: 700px) 100vw, 1120px" loading="eager" />
+    <figcaption>
+      <span class="t">{w.title}</span>
+      <span class="y">{w.year ?? years(s)}</span>
+      <span class="d">{w.medium || s.medium}<br>{formats(s.formats)}<br>Edition of {s.edition}</span>
+    </figcaption>
+  </figure>
+  <nav class="pager" aria-label="Works in this series">
+    {prev ? <a href={`${base}${prev.key}/`} rel="prev">← Previous</a> : <span>← Previous</span>}
+    {next ? <a href={`${base}${next.key}/`} rel="next">Next →</a> : <span>Next →</span>}
+  </nav>
+</Base>

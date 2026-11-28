@@ -1,0 +1,92 @@
+{
+  "title": "The Machine",
+  "cycle": "",
+  "order": 2,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": true,
+  "location": "",
+  "technique": "Algorithmic process on the artist's photographs",
+  "medium": "Archival pigment print on Dibond",
+  "formats": [
+    {
+      "width": 80,
+      "height": 140,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5",
+  "works_total": 98,
+  "tagline": "A photograph, eighty-three steps, and the path of a memory.",
+  "description": "For a long time I worked on my photographs with the same gestures: duplicate the image, transform it, turn it, blend it with itself, start again. I broke these gestures down into a grammar and wrote a machine that carries them out on its own, choosing at every step what to do. Each image becomes the starting point for the next.\n\nEach panel begins with a photograph, a rock crossed by a fissure, a lichen, and follows it for eighty-three steps in a single continuous grid. The texture dissolves, the image fades into black or is lost in white, and sometimes it lights up again with a colour the photograph did not show. Some forms cross the whole journey; others appear along the way and stay.\n\nIt is the path of a memory: it starts from a real event, and each time it returns it loses something, changes in colour and line, and goes on existing. The machine adds nothing the photograph did not already hold. The complexity belongs to the world; the memory is a reduction of it.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "the-machine-0070",
+      "title": "The Machine: 0070",
+      "year": null,
+      "image": "./the-machine-0070.jpg",
+      "alt": "A grid of 84 frames: lichen-covered rock with two dark vertical bands, mirrored into pale greys, a long fade to white, touches of violet and pink, ending on black with white lace",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "the-machine-0052",
+      "title": "The Machine: 0052",
+      "year": null,
+      "image": "./the-machine-0052.jpg",
+      "alt": "A grid of 84 frames: a pale rock surface turns white, then grey and black, long dark green and violet stretches, ending in red, pink and cyan",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "the-machine-0064",
+      "title": "The Machine: 0064",
+      "year": null,
+      "image": "./the-machine-0064.jpg",
+      "alt": "A grid of 84 frames: a dark fissure in rock runs vertically through every row while the fields around it shift between white, grey and black",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "the-machine-0132",
+      "title": "The Machine: 0132",
+      "year": null,
+      "image": "./the-machine-0132.jpg",
+      "alt": "A grid of 84 frames: lichen on grey rock dissolves into mirrored lace patterns, then mostly black frames cut by horizontal bands of grey and white",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "the-machine-0137",
+      "title": "The Machine: 0137",
+      "year": null,
+      "image": "./the-machine-0137.jpg",
+      "alt": "A grid of 84 frames: lichen and a horizontal crack become symmetrical lace patterns in white, grey and black, ending in violet",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "the-machine-2770",
+      "title": "The Machine: 2770",
+      "year": null,
+      "image": "./the-machine-2770.jpg",
+      "alt": "A grid of 84 frames: pale rock with a dark fold turns white, and mirrored marks shrink to a few black dots on white and grey",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}

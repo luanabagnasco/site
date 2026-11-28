@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import ResearchIndex from '../../../components/ResearchIndex.astro';
+import { allTags, sortedTexts, tagSlug } from '../../../lib/texts';
+
+export const getStaticPaths = (async () => {
+  const texts = await sortedTexts();
+  const tags = allTags(texts);
+  return tags.map((tag) => ({
+    params: { tag: tagSlug(tag) },
+    props: { tag, tags, texts: texts.filter((t) => t.data.tags.includes(tag)) },
+  }));
+}) satisfies GetStaticPaths;
+
+const { tag, tags, texts } = Astro.props;
+---
+<Base title={`Research: ${tag}`} active="Research">
+  <ResearchIndex texts={texts} tags={tags} current={tag} />
+</Base>

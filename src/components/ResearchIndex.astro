@@ -1,0 +1,34 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { firstSentence, inline } from '../lib/format';
+import { tagSlug } from '../lib/texts';
+
+interface Props { texts: CollectionEntry<'texts'>[]; tags: string[]; current?: string }
+const { texts, tags, current } = Astro.props;
+---
+<div class="research-head">
+  <h1>Research</h1>
+  <p class="sub">Writings on the practice: theoretical, philosophical, retrospective.</p>
+  {tags.length > 0 && (
+    <nav class="tags" aria-label="Filter by tag">
+      <ul>
+        <li><a href="/research/" aria-current={current ? undefined : 'page'}>all</a></li>
+        {tags.map((t) => <li><a href={`/research/tag/${tagSlug(t)}/`} aria-current={t === current ? 'page' : undefined}>{t}</a></li>)}
+      </ul>
+    </nav>
+  )}
+</div>
+<ul class="entries">
+  {texts.map((t) => (
+    <li class="entry">
+      <a href={`/research/${t.id}/`}>
+        <span class="yr">{t.data.year}</span>
+        <span class="body">
+          <span class="tt">{t.data.title}</span>
+          <span class="line" set:html={inline(t.data.summary || firstSentence(t.body ?? ''))} />
+        </span>
+        <span class="tg">{t.data.tags.join(' · ')}</span>
+      </a>
+    </li>
+  ))}
+</ul>

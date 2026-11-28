@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import ResearchIndex from '../../components/ResearchIndex.astro';
+import { allTags, sortedTexts } from '../../lib/texts';
+
+const texts = await sortedTexts();
+---
+<Base title="Research" description="Writings on the practice: theoretical, philosophical, retrospective." active="Research" noindex={texts.length === 0}>
+  <ResearchIndex texts={texts} tags={allTags(texts)} />
+</Base>

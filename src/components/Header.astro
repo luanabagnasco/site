@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import { SITE } from '../lib/site';
+
+interface Props { active?: string }
+const { active } = Astro.props;
+
+// Menu: Work · progetti (per ora voci dirette) · Research · About.
+// Research compare nel menu solo quando c'è almeno un testo pubblicato.
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+const hasTexts = (await getCollection('texts')).length > 0;
+const items = [
+  { label: 'Work', href: '/' },
+  ...projects.map((p) => ({ label: p.data.nav_label, href: `/projects/${p.id}/` })),
+  ...(hasTexts ? [{ label: 'Research', href: '/research/' }] : []),
+  { label: 'About', href: '/about/' },
+];
+---
+<header class="site-header">
+  <div class="id">
+    <a class="name" href="/">{SITE.name}</a>
+    <p class="claim">{SITE.claim}</p>
+  </div>
+  <nav aria-label="Main">
+    <ul>
+      {items.map((i) => (
+        <li><a href={i.href} aria-current={i.label === active ? (Astro.url.pathname === i.href ? 'page' : 'true') : undefined}>{i.label}</a></li>
+      ))}
+    </ul>
+  </nav>
+</header>

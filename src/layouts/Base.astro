@@ -1,0 +1,65 @@
+---
+// Font in self-hosting, solo alfabeti latini (latin e latin-ext).
+import '@fontsource/ibm-plex-sans/latin-400.css';
+import '@fontsource/ibm-plex-sans/latin-ext-400.css';
+import '@fontsource/ibm-plex-sans/latin-400-italic.css';
+import '@fontsource/ibm-plex-sans/latin-ext-400-italic.css';
+import '@fontsource/ibm-plex-sans/latin-500.css';
+import '@fontsource/ibm-plex-sans/latin-ext-500.css';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '@fontsource/ibm-plex-mono/latin-ext-400.css';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE } from '../lib/site';
+
+interface Props {
+  /** Titolo della pagina; vuoto per la pagina Work. */
+  title?: string;
+  /** Descrizione per motori di ricerca e anteprime dei link. */
+  description?: string;
+  /** Voce di menu attiva. */
+  active?: string;
+  /** Immagine per l'anteprima dei link (URL assoluto o relativo). */
+  image?: string;
+  /** Pagine da non indicizzare (404). */
+  noindex?: boolean;
+}
+
+const { title, description = SITE.claim, active, image, noindex = false } = Astro.props;
+const fullTitle = title ? `${title} — ${SITE.name}` : SITE.name;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = image ? new URL(image, Astro.site).href : undefined;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{fullTitle}</title>
+    <meta name="description" content={description}>
+    <link rel="canonical" href={canonical.href}>
+    {noindex && <meta name="robots" content="noindex">}
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#eceae6">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="sitemap" href="/sitemap.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content={SITE.name}>
+    <meta property="og:title" content={title ?? SITE.name}>
+    <meta property="og:description" content={description}>
+    <meta property="og:url" content={canonical.href}>
+    {ogImage && <meta property="og:image" content={ogImage}>}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'}>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="page">
+      <Header active={active} />
+      <main id="content">
+        <slot />
+      </main>
+      <Footer />
+    </div>
+  </body>
+</html>
