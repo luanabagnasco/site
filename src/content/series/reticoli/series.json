@@ -1,0 +1,92 @@
+{
+  "title": "Reticoli",
+  "cycle": "",
+  "order": 5,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": true,
+  "location": "",
+  "technique": "Digital photography, custom algorithm",
+  "medium": "Archival pigment print",
+  "formats": [
+    {
+      "width": 50,
+      "height": 66.7,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 1 AP",
+  "works_total": 158,
+  "tagline": "What a sky's light determines, and what it leaves possible.",
+  "description": "I photograph the sky wherever I go, and I treat each photograph as data. In *Reticoli* my code asks every point of a sky the same question: which is the easiest way down to the bottom edge of the image, if darkness is easy and light is costly?\n\nWhere the light changes, there is only one answer. The paths gather into branches and then into rivers, like water draining a valley, and the sky decides every one of them. Where the sky is uniform, the light stops making distinctions and countless paths become equally possible. There I let the rule draw them side by side, as close as they can be: a grey hatching appears, the grid I look through, visible exactly where the sky falls silent. When that silence is wide and has to pass through a narrow gap, the paths crowd together until they close into black. The light itself, which every path avoids, stays white paper.\n\nNothing is left to chance: the same photograph always gives the same network. Each work divides a sky into what its light determines and what it leaves possible.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "reticoli-7777",
+      "title": "Reticoli #7777",
+      "year": null,
+      "image": "./reticoli-7777.jpg",
+      "alt": "Black-and-white line drawing: the left half is a flat grey field of fine hatching; the right half is a dense branching tree; a small black wedge sits at the narrow outlet near the bottom.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "reticoli-4565",
+      "title": "Reticoli #4565",
+      "year": null,
+      "image": "./reticoli-4565.jpg",
+      "alt": "Two grey hatched slopes descend at 45 degrees from both sides into a central vertical line, with a black triangle where they meet and thin vertical threads along the bottom edge.",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "reticoli-7337",
+      "title": "Reticoli #7337",
+      "year": null,
+      "image": "./reticoli-7337.jpg",
+      "alt": "Grey hatching slides diagonally from the upper left into a large black wedge against two white vertical bands on the right edge; white horizontal ribbons cross the lower half.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "reticoli-8942",
+      "title": "Reticoli #8942",
+      "year": null,
+      "image": "./reticoli-8942.jpg",
+      "alt": "Parallel bands of grey hatching cross at 45 degrees like the veins of a leaf, with a black diagonal ribbon along the central rib.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "reticoli-9948",
+      "title": "Reticoli #9948",
+      "year": null,
+      "image": "./reticoli-9948.jpg",
+      "alt": "A grey hatched field in the upper right ends in a black block on the right edge; below, a dense network of black branching lines drains diagonally to the bottom edge.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "reticoli-9949",
+      "title": "Reticoli #9949",
+      "year": null,
+      "image": "./reticoli-9949.jpg",
+      "alt": "A dense network of black branching lines over white and grey, crossed by a curved white band on the left and a single straight vertical line on the right.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}
