@@ -3,7 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import Base from '../../../layouts/Base.astro';
-import { inline, paragraphs, years } from '../../../lib/format';
+import { formats, inline, paragraphs, years } from '../../../lib/format';
 
 export const getStaticPaths = (async () => {
   const series = await getCollection('series');
@@ -24,6 +24,7 @@ const og = await getImage({ src: cover.image, width: 1200, format: 'jpg' });
     <h1>{s.title}</h1>
     {s.description && <div class="text">{paragraphs(s.description).map((p) => <p set:html={inline(p)} />)}</div>}
     <p class="lbl">{years(s)} · {count}</p>
+    <p class="lbl">{formats(s.formats)} · Edition of {s.edition}</p>
     {meta && <p class="lbl">{meta}</p>}
   </div>
   <ul class="works">
