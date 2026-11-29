@@ -1,0 +1,92 @@
+{
+  "title": "Les Hasards Sauvages",
+  "cycle": "",
+  "order": 3,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Custom algorithm (heavy tails)",
+  "medium": "Print on Dibond",
+  "formats": [
+    {
+      "width": 80,
+      "height": 100,
+      "unit": "cm"
+    }
+  ],
+  "edition": "3 + 1 AP",
+  "works_total": 192,
+  "tagline": "Windows onto computed worlds where a few immense events decide everything.",
+  "description": "Mandelbrot called it *hasard sauvage*, wild randomness: the chance of floods and markets, where a single event can outweigh all the others together. A mind raised on ordinary years files such events among the impossible, and notices them only when they arrive.\n\nI built worlds that obey this law and opened windows onto them. In each world a few immense events decide the shape of everything else, and a single threshold divides black from white. I keep a window only when no form fits inside it whole, when every mass and every void touches the edge and carries on beyond it.\n\nWhat stays on the sheet is the margin of an event too large to be contained: the curve of a mass whose centre lies elsewhere, the narrow waist between two distant forces, a small form slipping out at a corner. How large these fragments are in their world remains unknown, and I choose to leave it so.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "2847979-02",
+      "title": "LHS (2847979, 02)",
+      "year": null,
+      "image": "./2847979-02.jpg",
+      "alt": "A large black mass enters from the right with an angled, softly curving profile; a small black curve touches the left edge.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "10595870-02",
+      "title": "LHS (10595870, 02)",
+      "year": null,
+      "image": "./10595870-02.jpg",
+      "alt": "A broad black form hangs from the top and sweeps down to the right; a second black form rises at the bottom right.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "14078362-06",
+      "title": "LHS (14078362, 06)",
+      "year": null,
+      "image": "./14078362-06.jpg",
+      "alt": "A tall black mass fills the right side, its edge a long slow curve; a small black form appears in the bottom left corner.",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "1621313-07",
+      "title": "LHS (1621313, 07)",
+      "year": null,
+      "image": "./1621313-07.jpg",
+      "alt": "A black block rises from the bottom left with a rounded shoulder; a second black form crosses the top right corner.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "3637365-17",
+      "title": "LHS (3637365, 17)",
+      "year": null,
+      "image": "./3637365-17.jpg",
+      "alt": "A single black field fills the left side, its edge a vertical curve that swells toward the bottom.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "5178126-17",
+      "title": "LHS (5178126, 17)",
+      "year": null,
+      "image": "./5178126-17.jpg",
+      "alt": "A black mass with a pointed, faceted profile fills the left side; a small black curve touches the right edge.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}
