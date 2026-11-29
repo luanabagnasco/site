@@ -1,0 +1,97 @@
+{
+  "title": "Morphographies (The Sky's Diary)",
+  "cycle": "",
+  "order": 5,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Continuous cellular automaton (Lenia) on photographs of skies",
+  "medium": "Archival Pigment Print",
+  "formats": [
+    {
+      "width": 45,
+      "height": 60,
+      "unit": "cm"
+    },
+    {
+      "width": 60,
+      "height": 80,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 1 AP",
+  "works_total": 215,
+  "tagline": "Forms grown from the light of clouds by a single rule.",
+  "description": "The sky is what I photograph most. Over the years the clouds have piled up into an archive, taken without knowing what they held.\n\nFor *Morphographies* I wrote a single rule and gave it to every sky. The rule looks at each point of light through a ring of neighbours: where the light around it has the right measure, the point lights up; where there is too much or too little, it fades. It belongs to Lenia, a family of continuous cellular automata. In a few steps, membranes, rings, shells and chains grow out of the light of the clouds. They were already there, as differences the eye cannot separate.\n\nLeft to run, the same rule turns chaotic and forgets the sky it started from. I stop before that, while the form is new and the sky still determines it. Nothing random enters the process: chance happened once, when I took the photograph.\n\nThese forms look alive without being alive. They are forms of possibility, written by an algorithm as a derivative of light. The object is there, it is not here: the sky causes every image and appears in none.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "123645-7-014",
+      "title": "123645, 7, 014",
+      "year": null,
+      "image": "./123645-7-014.jpg",
+      "alt": "A dark grey organic mass enters from the left edge, with root-like filaments above and pale rings to the right, on a white ground",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "123643-8-012",
+      "title": "123643, 8, 012",
+      "year": null,
+      "image": "./123643-8-012.jpg",
+      "alt": "A large rounded body closed by a continuous membrane fills the centre, with a small black ring in the lower corner",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "123644-7-014",
+      "title": "123644, 7, 014",
+      "year": null,
+      "image": "./123644-7-014.jpg",
+      "alt": "A dark open vessel shape in the upper left, the rest a field of pale greys and white space",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "123643-7-014",
+      "title": "123643, 7, 014",
+      "year": null,
+      "image": "./123643-7-014.jpg",
+      "alt": "A dark S-shaped band on the right, parallel flowing lines on the left and a closed ring below",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "123642-7-014",
+      "title": "123642, 7, 014",
+      "year": null,
+      "image": "./123642-7-014.jpg",
+      "alt": "A horizontal band of dense dark networks above pale undulating layers",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "123642-8-012",
+      "title": "123642, 8, 012",
+      "year": null,
+      "image": "./123642-8-012.jpg",
+      "alt": "Two clustered bodies left and right, linked by thin threads, above an empty white band",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}
