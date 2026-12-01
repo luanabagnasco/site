@@ -32,14 +32,14 @@ const eager = () => { const e = first; first = false; return e; };
     b.kind === 'cycle' ? (
       <section class="cycle" aria-labelledby={`c-${b.cycle.id}`}>
         <div class="cycle-head">
-          <h2 class="lbl" id={`c-${b.cycle.id}`}>{b.cycle.data.title.toUpperCase()}</h2>
+          <h2 class="lbl cycle-title" id={`c-${b.cycle.id}`}>{b.cycle.data.title.toUpperCase()}</h2>
           {b.cycle.data.tagline && <p class="tagline">{b.cycle.data.tagline}</p>}
         </div>
         <ul class="covers">{b.items.map((s) => <Cover series={s} eager={eager()} />)}</ul>
       </section>
     ) : (
       <section class="cycle" aria-labelledby="c-series">
-        <h2 class="lbl" id="c-series">SERIES</h2>
+        <h2 class="lbl cycle-title" id="c-series">SERIES</h2>
         <ul class="covers">{b.items.map((s) => <Cover series={s} eager={eager()} />)}</ul>
       </section>
     ),
