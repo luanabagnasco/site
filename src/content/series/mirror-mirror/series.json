@@ -1,0 +1,92 @@
+{
+  "title": "Mirror Mirror",
+  "cycle": "origins",
+  "order": 6,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "Basel",
+  "technique": "Digital photography, post-production",
+  "medium": "Archival pigment print",
+  "formats": [
+    {
+      "width": 50,
+      "height": 70,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 1 AP",
+  "works_total": 8,
+  "tagline": "A glass office building in Basel, rewritten by light.",
+  "description": "*Mirror Mirror* begins with a building I pass through for work on my days in Basel: an office building with a glass façade, the kind of place that usually stays in the background of an ordinary day.\n\nI photographed the façade and layered the images over one another until the glass turned into a field of colour: ochre, cobalt, violet, a green like water. Under that field the curtain wall keeps coming back to the surface, its joints, its profiles, the horizontal lines of each floor. The structure is never fully erased and never fully legible.\n\nWhat holds the series together is the resistance of form. The building goes on being what it is, and at the same time becomes, through light, something it had never been: its own reflection, and its own opposite.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "mirror00008-9zlj",
+      "title": "Mirror Mirror #8",
+      "year": null,
+      "image": "./mirror00008-9zlj.jpg",
+      "alt": "A large ochre field on the left with dark green torn shapes, a black vertical band, and a panel of deep blue and pale glass on the right",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "mirror00007-xha7",
+      "title": "Mirror Mirror #7",
+      "year": null,
+      "image": "./mirror00007-xha7.jpg",
+      "alt": "Horizontal bands of ochre, grey and blue crossed by brown verticals, like floors of a façade seen through layers of glass",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "mirror00001-tr6n",
+      "title": "Mirror Mirror #1",
+      "year": null,
+      "image": "./mirror00001-tr6n.jpg",
+      "alt": "Stacked horizontal bands of violet, indigo and amber, with pale curved handle-like shapes and a warm white band near the bottom",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "mirror00003-64d0",
+      "title": "Mirror Mirror #3",
+      "year": null,
+      "image": "./mirror00003-64d0.jpg",
+      "alt": "A grid of bright blue panes and white mullions crossed by a pink arc and ochre planes, above a black lower band",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "mirror00005-o8f8",
+      "title": "Mirror Mirror #5",
+      "year": null,
+      "image": "./mirror00005-o8f8.jpg",
+      "alt": "Overlapping translucent planes in blue, lilac and pale yellow, cut by diagonal dark lines",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "mirror00006-5nkf",
+      "title": "Mirror Mirror #6",
+      "year": null,
+      "image": "./mirror00006-5nkf.jpg",
+      "alt": "Horizontal bands of green, deep blue and yellow, with brown curved shapes and thin dark lines marking floors",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}

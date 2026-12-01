@@ -1,0 +1,92 @@
+{
+  "title": "820",
+  "cycle": "origins",
+  "order": 12,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "Interiors",
+  "technique": "Digital photography, post-production",
+  "medium": "Archival Pigment Print",
+  "formats": [
+    {
+      "width": 30,
+      "height": 45,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 1 AP",
+  "works_total": 10,
+  "tagline": "Domestic light, eight minutes and twenty seconds old.",
+  "description": "Sunlight takes about eight minutes and twenty seconds to reach the Earth. Every ray that enters a room left the sun before we could see it, and arrives from a moment that no longer exists at its source.\n\nI photographed this light where I live and work: on a carpet, on a wall, across the floor beneath a window, behind a plant. I looked at shadows and patches of light as traces of that interval, the geometry left by photons that set out minutes earlier.\n\nThe titles keep the hour and the place of an ordinary day: a February morning, an afternoon in Basel, later that Monday. In these interiors cosmic time and domestic space meet, and photographing them becomes a way of keeping something that has already gone.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "820-low-a-clean-carpet-page-00001-mpti",
+      "title": "A Clean Carpet",
+      "year": null,
+      "image": "./820-low-a-clean-carpet-page-00001-mpti.jpg",
+      "alt": "Two black vertical shapes, one above the other, on a pale ground scattered with fine black specks",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "820-low-a-fake-bamboo-page-00001-vkqe",
+      "title": "A Fake Bamboo",
+      "year": null,
+      "image": "./820-low-a-fake-bamboo-page-00001-vkqe.jpg",
+      "alt": "The black shadow of a plant and a grid of window panes on a cream ground, leaves stretching to the right",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "820-low-afternoon-in-basel-page-0001-0246",
+      "title": "Afternoon in Basel",
+      "year": null,
+      "image": "./820-low-afternoon-in-basel-page-0001-0246.jpg",
+      "alt": "Black vertical bands and diagonal bars over a grey textured wall, cut by a thin white vertical line",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "820-low-february-morning-page-00001-u2xv",
+      "title": "February Morning",
+      "year": null,
+      "image": "./820-low-february-morning-page-00001-u2xv.jpg",
+      "alt": "Thin white parallel lines folding at an angle on a black ground, with khaki stripes along the bottom",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "820-low-later-that-monday-page-00001-y2z0",
+      "title": "Later that Monday",
+      "year": null,
+      "image": "./820-low-later-that-monday-page-00001-y2z0.jpg",
+      "alt": "Fine pale horizontal lines across a black field, with a grey triangle at the lower right",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "820-low-the-office-window-page-00001-5ryv",
+      "title": "The Office Window",
+      "year": null,
+      "image": "./820-low-the-office-window-page-00001-5ryv.jpg",
+      "alt": "Rows of grainy pale rectangles, the shape of window panes, separated by black on a black ground",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}

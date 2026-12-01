@@ -1,0 +1,92 @@
+{
+  "title": "Cotton",
+  "cycle": "origins",
+  "order": 2,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "Genova",
+  "technique": "Digital photography, post-production",
+  "medium": "Archival pigment print",
+  "formats": [
+    {
+      "width": 50,
+      "height": 70,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 1 AP",
+  "works_total": 10,
+  "tagline": "Trees beside Genoa's cotton warehouses, holding every moment of change at once.",
+  "description": "The title comes from the place. Genoa's Magazzini del Cotone were built as general warehouses at the end of the nineteenth century, became a cotton depot in the century that followed, and today hold cinemas, shops and congress halls. The building has already gone through its change, and carries it on its surface for anyone to read.\n\nI photographed the trees nearby, from below, at night in December. Within a single walk they held every moment of that same change: branches still bare, with the bud waiting; canopies already full; and, on some limbs, both states at once, bare wood beside new leaves.\n\nIn the images the sky turns white and the leaves take on colours of their own, orange, violet, cobalt, while the branches stay legible. The building shows one transformation, complete. The trees keep the whole cycle together: the waiting, the arrival, and the threshold between them.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "cotton00001-3sj9",
+      "title": "Cotton #1",
+      "year": null,
+      "image": "./cotton00001-3sj9.jpg",
+      "alt": "Pale blue branches against a white sky, with orange, violet and teal leaves",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "cotton00002-5d4y",
+      "title": "Cotton #2",
+      "year": null,
+      "image": "./cotton00002-5d4y.jpg",
+      "alt": "Pale cream and grey branches against white, leaves turning from red at the top to green below, a blue cluster at the centre",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "cotton00005-nuxf",
+      "title": "Cotton #5",
+      "year": null,
+      "image": "./cotton00005-nuxf.jpg",
+      "alt": "Bare blue-grey branches reaching into a white sky, amber and violet leaves gathered in the lower half",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "cotton00007-p5vh",
+      "title": "Cotton #7",
+      "year": null,
+      "image": "./cotton00007-p5vh.jpg",
+      "alt": "A thick blue-violet branch rising diagonally through dense olive and pale green leaves",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "cotton00008-l6pv",
+      "title": "Cotton #8",
+      "year": null,
+      "image": "./cotton00008-l6pv.jpg",
+      "alt": "Close-up of overlapping leaves in pink, coral, deep blue and green, crossed by pale branches",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "cotton00010-5v3v",
+      "title": "Cotton #10",
+      "year": null,
+      "image": "./cotton00010-5v3v.jpg",
+      "alt": "Two clumps of dark green and plum leaves against a white sky, an orange trunk rising at the lower right",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}
