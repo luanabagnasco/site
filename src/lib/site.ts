@@ -3,5 +3,5 @@ export const SITE = {
   name: 'Luana Bagnasco',
   claim: 'One must imagine the artist happy.',
   instagram: 'https://www.instagram.com/luanabagnascoart',
-  copyright: '© Luana Bagnasco · Made in Switzerland',
+  copyright: '© Luana Bagnasco',
 };
