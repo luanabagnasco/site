@@ -31,7 +31,7 @@ const og = await getImage({ src: w.image, width: 1200, format: 'jpg' });
     <figcaption>
       <span class="t">{w.title}</span>
       <span class="y">{w.year ?? years(s)}</span>
-      <span class="d">{w.medium || s.medium}<br>{formats(s.formats)}<br>Edition of {s.edition}</span>
+      <span class="d">{w.medium || s.medium}<br>{formats(w.formats.length ? w.formats : s.formats)}<br>Edition of {s.edition}</span>
     </figcaption>
   </figure>
   <nav class="pager" aria-label="Works in this series">

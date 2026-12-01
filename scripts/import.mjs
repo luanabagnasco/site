@@ -67,6 +67,10 @@ await mkdir(join(ROOT, 'settings'), { recursive: true });
 }
 
 // ---------- serie ----------
+// Formati validi (larghezza e altezza > 0). Un'opera senza formati propri usa quelli della serie.
+const cleanFormats = (list) =>
+  (list ?? []).filter((f) => f.width > 0 && f.height > 0).map((f) => ({ width: f.width, height: f.height, unit: f.unit || 'cm' }));
+
 for (const [id, s] of Object.entries(data.series ?? {})) {
   const dir = join(ROOT, 'series', id);
   if (s.status === 'withdraw') { await rm(dir, { recursive: true, force: true }); report.push(`ritirata: serie ${id}`); continue; }
@@ -84,6 +88,7 @@ for (const [id, s] of Object.entries(data.series ?? {})) {
       medium: clean(w.medium),
       technique: clean(w.technique),
       location: clean(w.location),
+      formats: cleanFormats(w.formats),
     });
   }
   await writeFile(join(dir, 'series.json'), json({
@@ -96,7 +101,7 @@ for (const [id, s] of Object.entries(data.series ?? {})) {
     location: clean(s.location),
     technique: clean(s.technique),
     medium: clean(s.medium),
-    formats: (s.formats ?? []).filter((f) => f.width > 0 && f.height > 0).map((f) => ({ width: f.width, height: f.height, unit: f.unit || 'cm' })),
+    formats: cleanFormats(s.formats),
     edition: clean(s.edition),
     works_total: s.works_total,
     tagline: clean(s.tagline),
