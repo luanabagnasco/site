@@ -1,0 +1,92 @@
+{
+  "title": "Spectral Spring",
+  "cycle": "origins",
+  "order": 11,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "Venezia",
+  "technique": "Digital photography, post-production",
+  "medium": "Archival pigment print",
+  "formats": [
+    {
+      "width": 50,
+      "height": 70,
+      "unit": "cm"
+    }
+  ],
+  "edition": "3 + 1 AP",
+  "works_total": 8,
+  "tagline": "Treetops in Venice, their light rewritten in impossible colours.",
+  "description": "*Spectral Spring* begins on a sunlit afternoon in Venice, crossing the Giardini della Biennale. I looked up, and between the treetops along the avenue the leaves were full of light.\n\nI kept that light and rewrote it. The sky closed into a black void, and the foliage moved toward colours no tree has: violet, crimson, cyan, a white that belongs to no season. The branches stayed, as pale lines running through the canopy, so the trees are still there even after their green is gone.\n\nWhat remains is the light the canopy held that day, carried into another register. The grove becomes an apparition against the dark, a spring seen in a spectrum the eye was never meant to read.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "trees006-64qc",
+      "title": "Spectral Spring #6",
+      "year": null,
+      "image": "./trees006-64qc.jpg",
+      "alt": "Treetops seen from below in crimson, violet and lilac, pale branches crossing, a black void at the centre",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "trees001-r36z",
+      "title": "Spectral Spring #1",
+      "year": null,
+      "image": "./trees001-r36z.jpg",
+      "alt": "Foliage in red, peach and icy white around a black void, blue-violet leaves in the lower half",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "trees004-m3my",
+      "title": "Spectral Spring #4",
+      "year": null,
+      "image": "./trees004-m3my.jpg",
+      "alt": "Two masses of foliage in pastel pink, mint and lilac on either side of a wide black diagonal",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "trees008-m6z3",
+      "title": "Spectral Spring #8",
+      "year": null,
+      "image": "./trees008-m6z3.jpg",
+      "alt": "Crimson and pink leaves along the top, white and pale blue leaves on the right, a black void between them",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "trees007-cv5o",
+      "title": "Spectral Spring #7",
+      "year": null,
+      "image": "./trees007-cv5o.jpg",
+      "alt": "A canopy in orange, pink and lilac at the upper right, blue foliage on the left, a large black void at the lower right",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "trees009-th3w",
+      "title": "Spectral Spring #9",
+      "year": null,
+      "image": "./trees009-th3w.jpg",
+      "alt": "A black void at the upper left, pale lilac and white leaves on the right, fine violet foliage below",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}

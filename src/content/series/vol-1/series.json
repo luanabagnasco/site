@@ -1,0 +1,92 @@
+{
+  "title": "Vol. 1",
+  "cycle": "the-entropic-book",
+  "order": 1,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Algorithmic process from statistical and physical systems, manual composition",
+  "medium": "Paperback book, black and white interior on uncoated paper, 76 pages",
+  "formats": [
+    {
+      "width": 14.8,
+      "height": 21,
+      "unit": "cm"
+    }
+  ],
+  "edition": "20 prototype copies",
+  "works_total": 54,
+  "tagline": "Fifty-four plates on the threshold where noise becomes meaning.",
+  "description": "The world is not extraordinary. Almost everything happens on the wide plain of the ordinary, where differences wear down and meaning sinks into background noise, while our attention goes to the peaks until we believe the exception is the rule. We do not prepare for the rare event because, for us, the world is Gaussian.\n\nThis book gathers that noise and looks for the threshold where disorder turns, to the eye, into meaning. I built four systems on models of matter and language from the first half of the twentieth century: a magnetic lattice held at the edge between order and agitation; filtered noise that becomes cloud or labyrinth depending on the frequencies it keeps; fields of rare events, where a single deviation outweighs all the ordinary ones together; and chains of probability that rewrite my own theoretical texts as language without intention. Each system works alone from a few rules, and I chose what stays in the volume and in what order.\n\nThe result is an atlas of fifty-four plates in black and white, a herbarium of specimens that existed before they were found. Turning its pages means crossing the routine of noise until the rare event appears and stays in memory. If a page seems to say something, that meaning belongs to the reader.",
+  "count_note": "54 plates, 76 pages",
+  "status": "published",
+  "works": [
+    {
+      "key": "cover",
+      "title": "Cover",
+      "year": null,
+      "image": "./cover.jpg",
+      "alt": "Black book cover with the author's name and the title \"the entropic book vol. 1\" in large white lowercase letters",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "plate-10",
+      "title": "Plate 10",
+      "year": null,
+      "image": "./plate-10.jpg",
+      "alt": "A dense labyrinth of black and white winding strands of similar width filling the page",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "plate-11",
+      "title": "Plate 11",
+      "year": null,
+      "image": "./plate-11.jpg",
+      "alt": "Black and white patches of every size interlocking across the page, from large masses to small grains",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "plate-17",
+      "title": "Plate 17",
+      "year": null,
+      "image": "./plate-17.jpg",
+      "alt": "Nine lines of small serif text in the upper half of a white page, words following each other without forming sentences",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "plate-18",
+      "title": "Plate 18",
+      "year": null,
+      "image": "./plate-18.jpg",
+      "alt": "A white page with the single word \"uncollapse\" in large serif type near the top left",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "plate-26",
+      "title": "Plate 26",
+      "year": null,
+      "image": "./plate-26.jpg",
+      "alt": "A tall white almond shape opening in a black page, with a second white shape rising from the bottom edge",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}
