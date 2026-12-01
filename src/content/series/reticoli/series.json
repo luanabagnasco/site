@@ -4,9 +4,9 @@
   "order": 5,
   "year_start": 2026,
   "year_end": null,
-  "ongoing": true,
+  "ongoing": false,
   "location": "",
-  "technique": "Digital photography, custom algorithm",
+  "technique": "Algorithmic process on photographs of skies",
   "medium": "Archival pigment print",
   "formats": [
     {
@@ -18,7 +18,7 @@
   "edition": "5 + 1 AP",
   "works_total": 158,
   "tagline": "What a sky's light determines, and what it leaves possible.",
-  "description": "I photograph the sky wherever I go, and I treat each photograph as data. In *Reticoli* my code asks every point of a sky the same question: which is the easiest way down to the bottom edge of the image, if darkness is easy and light is costly?\n\nWhere the light changes, there is only one answer. The paths gather into branches and then into rivers, like water draining a valley, and the sky decides every one of them. Where the sky is uniform, the light stops making distinctions and countless paths become equally possible. There I let the rule draw them side by side, as close as they can be: a grey hatching appears, the grid I look through, visible exactly where the sky falls silent. When that silence is wide and has to pass through a narrow gap, the paths crowd together until they close into black. The light itself, which every path avoids, stays white paper.\n\nNothing is left to chance: the same photograph always gives the same network. Each work divides a sky into what its light determines and what it leaves possible.",
+  "description": "I photograph the sky wherever I go, and I treat each photograph as data. In *Reticoli* my code asks every point of a sky the same question: which is the easiest way down to the bottom edge of the image, if darkness is easy and light is costly?\n\nWhere the light in the photograph changes, each point has only one easiest way down. These paths join one another, first into branches, then into rivers, like water draining a valley. They appear as black lines, and the sky decides every one of them.\nWhere the sky is uniform, there is no single easiest way: many paths are equally good, and the light no longer chooses between them. There the rule draws all of them, side by side, and they become a grey hatching. This grey is the only place where the rule itself becomes visible, because the sky has nothing left to say.\nWhen a large uniform area has to drain through a narrow passage, the paths press together so tightly that they merge into solid black.\nThe brightest light, which every path avoids, stays white.\n\nNothing is left to chance: the same photograph always gives the same network. Each work divides a sky into what its light determines and what it leaves possible.",
   "count_note": "",
   "status": "published",
   "works": [
