@@ -49,6 +49,7 @@ main { display: flex; flex-direction: column; gap: clamp(36px, 6vw, 72px); flex:
 .cycle { display: flex; flex-direction: column; gap: 28px; }
 .cycle-head { display: flex; flex-direction: column; gap: 8px; max-width: 680px; }
 .cycle-head .tagline { color: var(--mute); }
+.cycle-title { font-size: 14px; letter-spacing: 0.08em; }
 .covers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin: 0; padding: 0; list-style: none; }
 .cover a { display: flex; flex-direction: column; gap: 12px; }
 .cover img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; }
