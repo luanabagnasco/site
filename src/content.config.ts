@@ -59,6 +59,7 @@ const series = defineCollection({
             medium: text,
             technique: text,
             location: text,
+            formats: z.array(format).default([]),
           }),
         )
         .min(1)
