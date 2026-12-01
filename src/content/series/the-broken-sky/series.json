@@ -1,0 +1,92 @@
+{
+  "title": "The Broken Sky",
+  "cycle": "origins",
+  "order": 9,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Digital processing of space telescope images",
+  "medium": "Archival Pigment Print",
+  "formats": [
+    {
+      "width": 50,
+      "height": 50,
+      "unit": "cm"
+    }
+  ],
+  "edition": "3 + 1 AP",
+  "works_total": 18,
+  "tagline": "Space telescope images of the sky, inverted and brought down to earth.",
+  "description": "*The Broken Sky* starts from photographs taken by space telescopes: nebulae, clouds of gas and dust where stars form, light that left its source long before it reached the lens.\n\nI inverted those images and reworked their colours until the sky came down to earth. The black of space turns pale like paper, the stars become small dark marks, and the glowing gas settles into ochre, rust, pink and a cold blue, closer to soil, stone and water than to the night.\n\nWhat the telescope recorded as an immense distance becomes something near, fragile, almost geological. The sky cracks, and the oldest signal we can see arrives as a landscape.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "thebrokensky-00005-supermassive-black-hole-4nyq",
+      "title": "Supermassive Black Hole",
+      "year": null,
+      "image": "./thebrokensky-00005-supermassive-black-hole-4nyq.jpg",
+      "alt": "A pale blue-white field with a dark star-like point on the left, grey cloud shapes and a thin orange-red streak at the centre",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "thebrokensky-00018-nest-uwc3",
+      "title": "Nest",
+      "year": null,
+      "image": "./thebrokensky-00018-nest-uwc3.jpg",
+      "alt": "A pale pink field full of tiny dark stars around a large round cloud of blue-grey and rust",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "thebrokensky-00017-rosetta-stone-05uh",
+      "title": "Rosetta Stone",
+      "year": null,
+      "image": "./thebrokensky-00017-rosetta-stone-05uh.jpg",
+      "alt": "White billowing clouds on an ochre ground, crossed by dark blue filaments and small dark stars",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "thebrokensky-00022-the-orion-flower-j7dj",
+      "title": "The Orion flower",
+      "year": null,
+      "image": "./thebrokensky-00022-the-orion-flower-j7dj.jpg",
+      "alt": "A pale pink cloud opening around a dark blue-green centre, fading to white and light blue at the edges, with scattered dark stars",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "thebrokensky-00029-into-the-nursery-drs0",
+      "title": "Into the Nursery",
+      "year": null,
+      "image": "./thebrokensky-00029-into-the-nursery-drs0.jpg",
+      "alt": "Soft white cloud on the left meeting a deep blue turbulent cloud on the right",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "thebrokensky-00025-metamorphosis-cdbr",
+      "title": "Metamorphosis",
+      "year": null,
+      "image": "./thebrokensky-00025-metamorphosis-cdbr.jpg",
+      "alt": "A wide panorama of violet, pink and pale green clouds rising like ridges, with a few dark stars",
+      "cover": false,
+      "medium": "63",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}
