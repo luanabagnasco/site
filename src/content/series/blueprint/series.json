@@ -1,0 +1,92 @@
+{
+  "title": "Blueprint",
+  "cycle": "cosmogonia",
+  "order": 1,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Algorithmic process",
+  "medium": "Archival pigment print",
+  "formats": [
+    {
+      "width": 25,
+      "height": 35,
+      "unit": "cm"
+    }
+  ],
+  "edition": "5 + 1 AP",
+  "works_total": 95,
+  "tagline": "One ultraviolet photon, from the sky to the skin, drawn as a single white line.",
+  "description": "In 1800 William Herschel set a thermometer beyond the red, where the eye saw nothing, and the mercury rose. A year later, in Jena, Johann Wilhelm Ritter searched beyond the violet and watched silver chloride darken there faster than under any colour. That light is ultraviolet. Every day it crosses the sky and reaches our skin, and our eye, shielded by its lens, lets it pass unseen.\n\nPaul Klee wrote that art makes visible. In this series I take the sentence literally. An algorithm I wrote follows a single photon from the sun to the skin along a Lévy flight, a random walk of long straight crossings and dense clusters of tiny steps. Each image is born from a wavelength between 280 and 400 nanometres, and the wavelength sets the laws of the journey: shorter waves bounce through the sky many more times, and some are stopped before they reach the ground. The leaps grow shorter until, in the skin, where light begins to act, the motion turns minute and closes in a knot.\n\nThe path is drawn in white on a blue field, the blue of the sky and of the cyanotype, which gave its name to blueprints, technical drawings in white lines on blue. The works have no top or bottom, and each carries its wavelength in its title. The light stays beyond the eye; what appears is its path, a journey that happens every day, wherever light falls, and that no one has ever seen.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "blueprint-03-344-lt6k",
+      "title": "(03,344)",
+      "year": null,
+      "image": "./blueprint-03-344-lt6k.jpg",
+      "alt": "A thin white line on deep blue: long crossings at the top, tangled clusters in the middle, a dense knot at the lower right.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "blueprint-05-365-9nm-s5278744-9eez",
+      "title": "(05,365)",
+      "year": null,
+      "image": "./blueprint-05-365-9nm-s5278744-9eez.jpg",
+      "alt": "A thin white line on deep blue wanders through loose angular clusters and long straight crossings; a dense white knot sits on the left, near the middle.",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "blueprint-05-387-7w9t",
+      "title": "(05,387)",
+      "year": null,
+      "image": "./blueprint-05-387-7w9t.jpg",
+      "alt": "A thin white line on deep blue: tangled clusters at the top and lower down, a long crossing descending on the left, a dense knot at the upper left.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "blueprint-07-333-3owc",
+      "title": "(07,333)",
+      "year": null,
+      "image": "./blueprint-07-333-3owc.jpg",
+      "alt": "A thin white line on deep blue links sparse clusters across a mostly empty field; a dense knot sits at the upper right.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "blueprint-10-339-4nm-s11712195-0pkg",
+      "title": "(10,339)",
+      "year": null,
+      "image": "./blueprint-10-339-4nm-s11712195-0pkg.jpg",
+      "alt": "A thin white line on deep blue: two long parallel crossings on the left, a large tangled mass on the right with a small dense knot near the bottom.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "blueprint-11-309-952g",
+      "title": "(11,309)",
+      "year": null,
+      "image": "./blueprint-11-309-952g.jpg",
+      "alt": "A thin white line on deep blue rises diagonally through many angular clusters, with long crossings at the bottom; a dense knot sits on the right.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}

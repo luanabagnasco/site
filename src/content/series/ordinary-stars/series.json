@@ -1,0 +1,92 @@
+{
+  "title": "Ordinary Stars",
+  "cycle": "cosmogonia",
+  "order": 2,
+  "year_start": 2026,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Algorithmic process on stellar spectra from the STIS Next Generation Spectral Library (Hubble Space Telescope, STScI/MAST)",
+  "medium": "Archival pigment print on Dibond",
+  "formats": [
+    {
+      "width": 60,
+      "height": 75,
+      "unit": "cm"
+    }
+  ],
+  "edition": "3 + 1 AP",
+  "works_total": 379,
+  "tagline": "The light of catalogue stars, bent by a matter made of their own absences.",
+  "description": "Every star in this series goes by a technical name, with nothing romantic about it: HD019308, BD+413306, G188-22, catalogue designations gathered in a spectral library as terms of reference. They are ordinary stars in the old sense of the word: they belong to an order and stand in a row.\n\nOn its way out, their light crossed the star’s atmosphere, and there matter held part of it back. Each atom takes only its own colours: hydrogen, calcium, sodium and iron leave thin lines where the light is missing. Then the light travelled for years, sometimes for millennia, to a telescope in orbit. A star’s spectrum is made of these absences.\n\nFrom the absences I build a transparent matter. Each line becomes a veil, as thick as the missing light, that crosses the image without ever closing. The star’s own light passes through it, divided into forty colours: where the matter gathers it, it kindles into filaments; where it scatters it, darkness remains; along the folds it opens into its colours, and the colours the star held back arrive fainter. The lines in the ultraviolet and the infrared stay invisible, yet they decide where the others fall.\n\nThe spectrum tells how much light arrives and of what colour, and is silent about how it moves. Quantity and colour belong to the star, the gesture of the light to my rule. Each work shows the light of a star that does not know it is being watched, bent by its own absences.",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "cd-259286-a8iy",
+      "title": "CD-259286",
+      "year": 2026,
+      "image": "./cd-259286-a8iy.jpg",
+      "alt": "Bright arcs of light cross a dark ground, their edges split into red, yellow and green fringes; a white curve descends from the top through a translucent violet membrane.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "g115-58-r3qb",
+      "title": "G115-58",
+      "year": 2026,
+      "image": "./g115-58-r3qb.jpg",
+      "alt": "Crumpled translucent membranes on a dark ground, their folds traced by thin rainbow edges of red, yellow and cyan around deep violet hollows.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "hd031219-im87",
+      "title": "HD031219",
+      "year": 2026,
+      "image": "./hd031219-im87.jpg",
+      "alt": "A tall translucent veil rises on the left, crossed by horizontal bands of teal and violet; white filaments meet in bright points near the bottom.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "hd147550-znyu",
+      "title": "HD147550",
+      "year": 2026,
+      "image": "./hd147550-znyu.jpg",
+      "alt": "Blue-violet bands converge from the right toward a dark centre; white filaments cross at bright points, under a pale iridescent membrane at the upper left.",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "hd185351-32bj",
+      "title": "HD185351",
+      "year": 2026,
+      "image": "./hd185351-32bj.jpg",
+      "alt": "Thin rainbow filaments twist across the left half of a dark field; on the right, soft bands of green, violet and ochre fade into shadow.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    },
+    {
+      "key": "hd212516-o18m",
+      "title": "HD212516",
+      "year": 2026,
+      "image": "./hd212516-o18m.jpg",
+      "alt": "A network of white and amber filaments with red and green edges crosses a dark olive-brown ground, brightening where the lines meet.",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": ""
+    }
+  ]
+}
