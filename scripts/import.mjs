@@ -2,7 +2,8 @@
 //
 // Uso: node scripts/import.mjs <export.json> <cartella-immagini>
 //
-// <export.json> è il file «Esporta tutto» del compilatore: { cycles, series, pages, texts, about }.
+// <export.json> è il file «Esporta tutto» del compilatore: { cycles, settings, series, pages, texts, about }.
+// Cicli e ordine della pagina Work si riscrivono sempre: un cambio d'ordine entra nella PR anche da solo.
 // <cartella-immagini> contiene le immagini degli asset del compilatore, una per file,
 // con nome uguale all'id dell'asset (es. 4a855361a0a5aff570c24bdac006c433.jpg).
 //
@@ -56,6 +57,13 @@ for (const [id, c] of Object.entries(data.cycles ?? {})) {
   const path = join(ROOT, 'cycles', `${id}.json`);
   if (c.published === false) { await rm(path, { force: true }); continue; }
   await writeFile(path, json({ title: clean(c.title), tagline: clean(c.tagline), description: clean(c.description), order: c.order ?? 99 }));
+}
+
+// ---------- impostazioni della pagina Work ----------
+await mkdir(join(ROOT, 'settings'), { recursive: true });
+{
+  const w = data.settings?.work ?? {};
+  await writeFile(join(ROOT, 'settings', 'work.json'), json({ standalone_order: w.standalone_order ?? 1000 }));
 }
 
 // ---------- serie ----------

@@ -121,4 +121,12 @@ const about = defineCollection({
   }),
 });
 
-export const collections = { cycles, series, projects, texts, about };
+const settings = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/settings' }),
+  schema: z.object({
+    // Posizione del blocco «serie autonome» nella pagina Work, sulla stessa scala dell'order dei cicli.
+    standalone_order: z.number().default(1000),
+  }),
+});
+
+export const collections = { cycles, series, projects, texts, about, settings };
