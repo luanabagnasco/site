@@ -122,6 +122,16 @@ const about = defineCollection({
   }),
 });
 
+// Statement: una pagina sola, testo in Markdown (come i testi di Research).
+const statement = defineCollection({
+  loader: glob({ pattern: 'statement.md', base: './src/content/statement' }),
+  schema: z.object({
+    epigraph: text,
+    epigraph_author: text,
+    status,
+  }),
+});
+
 const settings = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/settings' }),
   schema: z.object({
@@ -130,4 +140,4 @@ const settings = defineCollection({
   }),
 });
 
-export const collections = { cycles, series, projects, texts, about, settings };
+export const collections = { cycles, series, projects, texts, about, statement, settings };

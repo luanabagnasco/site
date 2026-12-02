@@ -5,14 +5,16 @@ import { SITE } from '../lib/site';
 interface Props { active?: string }
 const { active } = Astro.props;
 
-// Menu: Work · progetti (per ora voci dirette) · Research · About.
-// Research compare nel menu solo quando c'è almeno un testo pubblicato.
+// Menu: Work · progetti (per ora voci dirette) · Research · Statement · About.
+// Research compare nel menu solo quando c'è almeno un testo pubblicato; Statement solo quando è pubblicato.
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const hasTexts = (await getCollection('texts')).length > 0;
+const hasStatement = (await getCollection('statement')).length > 0;
 const items = [
   { label: 'Work', href: '/' },
   ...projects.map((p) => ({ label: p.data.nav_label, href: `/projects/${p.id}/` })),
   ...(hasTexts ? [{ label: 'Research', href: '/research/' }] : []),
+  ...(hasStatement ? [{ label: 'Statement', href: '/statement/' }] : []),
   { label: 'About', href: '/about/' },
 ];
 ---

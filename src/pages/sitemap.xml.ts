@@ -7,6 +7,7 @@ export const GET: APIRoute = async ({ site }) => {
   const series = await getCollection('series');
   const projects = await getCollection('projects');
   const texts = await sortedTexts();
+  const hasStatement = (await getCollection('statement')).length > 0;
   const paths = [
     '/',
     ...series.flatMap((s) => [`/work/${s.id}/`, ...s.data.works.map((w) => `/work/${s.id}/${w.key}/`)]),
@@ -14,6 +15,7 @@ export const GET: APIRoute = async ({ site }) => {
     ...(texts.length ? ['/research/'] : []),
     ...texts.map((t) => `/research/${t.id}/`),
     ...allTags(texts).map((t) => `/research/tag/${tagSlug(t)}/`),
+    ...(hasStatement ? ['/statement/'] : []),
     '/about/',
   ];
   const body =
