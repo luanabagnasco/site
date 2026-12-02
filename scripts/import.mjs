@@ -2,7 +2,7 @@
 //
 // Uso: node scripts/import.mjs <export.json> <cartella-immagini>
 //
-// <export.json> è il file «Esporta tutto» del compilatore: { cycles, settings, series, pages, texts, about }.
+// <export.json> è il file «Esporta tutto» del compilatore: { cycles, settings, series, pages, texts, about, statement }.
 // Cicli e ordine della pagina Work si riscrivono sempre: un cambio d'ordine entra nella PR anche da solo.
 // <cartella-immagini> contiene le immagini degli asset del compilatore, una per file,
 // con nome uguale all'id dell'asset (es. 4a855361a0a5aff570c24bdac006c433.jpg).
@@ -169,6 +169,17 @@ if (PUBLISH.has(about?.status)) {
   report.push('about');
 } else if (!existsSync(join(ROOT, 'about', 'about.json'))) {
   console.warn('Attenzione: About non è ancora pubblicata.');
+}
+
+// ---------- Statement ----------
+// Pagina singola come About: si pubblica e si modifica, non si ritira.
+const statement = data.statement?.main;
+if (PUBLISH.has(statement?.status)) {
+  await mkdir(join(ROOT, 'statement'), { recursive: true });
+  const fm = { epigraph: clean(statement.epigraph), epigraph_author: clean(statement.epigraph_author), status: 'published' };
+  const head = Object.entries(fm).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n');
+  await writeFile(join(ROOT, 'statement', 'statement.md'), `---\n${head}\n---\n\n${toMarkdown(statement.body)}\n`);
+  report.push('statement');
 }
 
 console.log(report.length ? report.join('\n') : 'Niente da importare: nessun contenuto «ready», «modified» o «withdraw».');
