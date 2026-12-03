@@ -1,7 +1,7 @@
 {
   "title": "Spectral Spring",
   "cycle": "origins",
-  "order": 11,
+  "order": 5,
   "year_start": 2025,
   "year_end": null,
   "ongoing": false,
@@ -31,7 +31,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "trees001-r36z",
@@ -42,7 +43,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "trees004-m3my",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "trees008-m6z3",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "trees007-cv5o",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "trees009-th3w",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }

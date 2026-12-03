@@ -1,0 +1,98 @@
+{
+  "title": "Seeds",
+  "cycle": "genesi",
+  "order": 3,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Digital photography, post-production",
+  "medium": "Archival pigment print",
+  "formats": [
+    {
+      "width": 30,
+      "height": 40,
+      "unit": "cm"
+    }
+  ],
+  "edition": "3 + 1 AP",
+  "works_total": 8,
+  "tagline": "One clear sky in many colours, the starting point of every form.",
+  "description": "Every form in this cycle begins from a single clear sky. I photographed it on a day without clouds: a field of almost pure colour, crossed only by the thin trail of a plane. A sky like this carries very little information, and for that reason it can still become anything.\n\nI gave this one photograph different colours, blue, teal, night blue, violet, red, olive, and each colour became a separate starting point. The trail of the plane stays in the same place in every image, the only mark they all share.\n\nSunlight reaches us through this sky, and part of it, the ultraviolet, alters the living matter it crosses. Those alterations are mutations, and life owes its variety to them. These skies are where I begin to ask whether light can do the same inside an image.\n\n*These works are part of Genesi, an exploration of mutation, evolution and selection through light.*",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "seed-00001-fee9",
+      "title": "Seed #1",
+      "year": null,
+      "image": "./seed-00001-fee9.jpg",
+      "alt": "A clear sky shading from deep blue at the top to light blue below, with the faint trail of a plane at the right",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "seed-00002-eoxr",
+      "title": "Seed #2",
+      "year": null,
+      "image": "./seed-00002-eoxr.jpg",
+      "alt": "A clear sky shading from dark teal to bright cyan, with the faint trail of a plane at the right",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "seed-00003-u7ej",
+      "title": "Seed #3",
+      "year": null,
+      "image": "./seed-00003-u7ej.jpg",
+      "alt": "A clear sky in night blue, almost black at the top, with the trail of a plane barely visible",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "seed-00005-bm2t",
+      "title": "Seed #5",
+      "year": null,
+      "image": "./seed-00005-bm2t.jpg",
+      "alt": "A clear sky turned violet, deep at the top and lilac below, with the faint trail of a plane",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "seed-00006-zjg1",
+      "title": "Seed #6",
+      "year": null,
+      "image": "./seed-00006-zjg1.jpg",
+      "alt": "A clear sky turned red, dark at the top and coral below, with the faint trail of a plane",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "seed-00008-efx9",
+      "title": "Seed #8",
+      "year": null,
+      "image": "./seed-00008-efx9.jpg",
+      "alt": "A clear sky turned olive, dark at the top and yellow-green below, with the faint trail of a plane",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    }
+  ]
+}
