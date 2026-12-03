@@ -1,7 +1,7 @@
 {
   "title": "The Broken Sky",
   "cycle": "origins",
-  "order": 9,
+  "order": 4,
   "year_start": 2025,
   "year_end": null,
   "ongoing": false,
@@ -12,6 +12,16 @@
     {
       "width": 50,
       "height": 50,
+      "unit": "cm"
+    },
+    {
+      "width": 50,
+      "height": 60,
+      "unit": "cm"
+    },
+    {
+      "width": 50,
+      "height": 100,
       "unit": "cm"
     }
   ],
