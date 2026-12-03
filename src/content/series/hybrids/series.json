@@ -1,0 +1,98 @@
+{
+  "title": "Hybrids",
+  "cycle": "genesi",
+  "order": 1,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Algorithmic process, post-production",
+  "medium": "Fine art print mounted on Dibond",
+  "formats": [
+    {
+      "width": 70,
+      "height": 100,
+      "unit": "cm"
+    }
+  ],
+  "edition": "3 + 1 AP",
+  "works_total": 30,
+  "tagline": "Two Progenitors joined into one body, with traits neither had alone.",
+  "description": "A Hybrid is born when two Progenitors meet. I join them by hand, one image inside the other, until they can no longer be told apart: the currents of one run through the folds of the other, and colours that came from two different skies have to live in the same body.\n\nWhat comes out carries traits of both parents and something neither of them had, new edges, new contrasts, a density of forms that grows out of the encounter itself. Some pairings give nothing. Others give an image I could not have foreseen from either parent alone, and those are the ones I keep.\n\nInside each Hybrid the whole lineage is still present: the clear sky, the slow mutations of its light, the choice, and finally the mating that gives that light a body.\n\n*These works are part of Genesi, an exploration of mutation, evolution and selection through light.*",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "hybrid008-escb",
+      "title": "Hybrid #008",
+      "year": null,
+      "image": "./hybrid008-escb.jpg",
+      "alt": "Dense petal-like folds in red, coral, orange and yellow among dark violet, navy and green, with white masses at the lower left",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "hybrid006-e456",
+      "title": "Hybrid #006",
+      "year": null,
+      "image": "./hybrid006-e456.jpg",
+      "alt": "Folds of bronze, cream and wine red over black, with an iridescent blue and green patch at the upper right",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "hybrid011-2-1qtu",
+      "title": "Hybrid #011 V2",
+      "year": null,
+      "image": "./hybrid011-2-1qtu.jpg",
+      "alt": "Overlapping forms in cobalt, orange, red and white, with lilac and olive areas between them",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "hybrid0014-2-3yvx",
+      "title": "Hybrid #014 V2",
+      "year": null,
+      "image": "./hybrid0014-2-3yvx.jpg",
+      "alt": "Folds of orange, plum, magenta and olive on black, with large white shapes in the lower half",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "hybrid017-eedm",
+      "title": "Hybrid #017",
+      "year": null,
+      "image": "./hybrid017-eedm.jpg",
+      "alt": "Forms in deep blue, rose, coral and cream, crossed by black and white grainy edges",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "hybrid0032-2-4anp",
+      "title": "Hybrid #032 V2",
+      "year": null,
+      "image": "./hybrid0032-2-4anp.jpg",
+      "alt": "A diagonal band of marbled gold and black across wine red, plum and slate blue, with white patches at the bottom",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    }
+  ]
+}

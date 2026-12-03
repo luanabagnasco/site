@@ -1,0 +1,98 @@
+{
+  "title": "Progenitors",
+  "cycle": "genesi",
+  "order": 2,
+  "year_start": 2025,
+  "year_end": null,
+  "ongoing": false,
+  "location": "",
+  "technique": "Algorithmic process on photographs of the sky",
+  "medium": "Fine art print mounted on Dibond",
+  "formats": [
+    {
+      "width": 50,
+      "height": 70,
+      "unit": "cm"
+    }
+  ],
+  "edition": "3 + 1 AP",
+  "works_total": 14,
+  "tagline": "Forms grown from a clear sky, mutation after mutation, and kept by choice.",
+  "description": "Each Progenitor starts from one of the coloured skies and grows, step after step, through an algorithm I wrote. At every step the image is born from the one before. Its light drifts along slow currents, its colours shift a little, and here and there a point is thrown far from its place. Where the original sky was brightest it keeps pulling the image back, faintly, and where the light becomes too strong it spills into the surrounding points.\n\nOut of a sky with almost nothing in it come folds, petals, membranes, forms that look like organisms. The algorithm produced far more of them than I kept. I chose the ones whose structure held together and let the others go.\n\nEach title is the name the process gave the image when it was born, with the day and the hour of the run.\n\n*These works are part of Genesi, an exploration of mutation, evolution and selection through light.*",
+  "count_note": "",
+  "status": "published",
+  "works": [
+    {
+      "key": "r-p30-20251009-073340-000015-r1pe",
+      "title": "R_P30_20251009_073340_000015",
+      "year": null,
+      "image": "./r-p30-20251009-073340-000015-r1pe.jpg",
+      "alt": "Crowded petal-like folds in dark green and pale sage, lit from within, on a near-black ground",
+      "cover": true,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "r-p40-20251009-090836-000050-ldeb",
+      "title": "R_P40_20251009_090836_000050",
+      "year": null,
+      "image": "./r-p40-20251009-090836-000050-ldeb.jpg",
+      "alt": "Large black masses with grainy pale grey islands and one small sage-green patch",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "r-p40-20251009-090836-000020-tfwb",
+      "title": "R_P40_20251009_090836_000020",
+      "year": null,
+      "image": "./r-p40-20251009-090836-000020-tfwb.jpg",
+      "alt": "Overlapping folds of olive, moss green and brown, with pale cream edges catching the light",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "r-p40-20251009-085925-000015-8v4l",
+      "title": "R_P40_20251009_085925_000015",
+      "year": null,
+      "image": "./r-p40-20251009-085925-000015-8v4l.jpg",
+      "alt": "Folds in grey, white and dark brown, like crumpled petals in black and white with a faint pink cast",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "r-p20-20251009-073042-000025-eh1q",
+      "title": "R_P20_20251009_073042_000025",
+      "year": null,
+      "image": "./r-p20-20251009-073042-000025-eh1q.jpg",
+      "alt": "Soft clouds of olive and pale green over dark brown, with curling white edges in the lower half",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    },
+    {
+      "key": "r-p20-20251009-073812-000040-j6f4",
+      "title": "R_P20_20251009_073812_000040",
+      "year": null,
+      "image": "./r-p20-20251009-073812-000040-j6f4.jpg",
+      "alt": "Violet and indigo fields crossed diagonally by a band of marbled lilac and white",
+      "cover": false,
+      "medium": "",
+      "technique": "",
+      "location": "",
+      "formats": []
+    }
+  ]
+}
