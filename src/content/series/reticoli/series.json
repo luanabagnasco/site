@@ -7,7 +7,7 @@
   "ongoing": false,
   "location": "",
   "technique": "Algorithmic process on photographs of skies",
-  "medium": "Archival pigment print",
+  "medium": "Archival Pigment Print",
   "formats": [
     {
       "width": 50,
@@ -31,7 +31,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "reticoli-4565",
@@ -42,7 +43,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "reticoli-7337",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "reticoli-8942",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "reticoli-9948",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "reticoli-9949",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }

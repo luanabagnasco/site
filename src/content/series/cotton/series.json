@@ -7,7 +7,7 @@
   "ongoing": false,
   "location": "Genova",
   "technique": "Digital photography, post-production",
-  "medium": "Archival pigment print",
+  "medium": "Archival Pigment Print",
   "formats": [
     {
       "width": 50,
@@ -31,7 +31,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "cotton00002-5d4y",
@@ -42,7 +43,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "cotton00005-nuxf",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "cotton00007-p5vh",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "cotton00008-l6pv",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "cotton00010-5v3v",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }

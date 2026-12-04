@@ -7,7 +7,7 @@
   "ongoing": false,
   "location": "Molo Audace, Trieste",
   "technique": "Digital photography, post-production",
-  "medium": "Fine art print mounted on Dibond",
+  "medium": "Archival Pigment Print on Dibond",
   "formats": [
     {
       "width": 30,
@@ -36,7 +36,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "bora-2",
@@ -47,7 +48,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "bora-3",
@@ -58,7 +60,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "bora-5",
@@ -69,7 +72,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "bora-7",
@@ -80,7 +84,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "bora-8",
@@ -91,7 +96,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }

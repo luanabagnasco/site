@@ -18,7 +18,7 @@
   "edition": "3 + 1 AP",
   "works_total": 379,
   "tagline": "The light of catalogue stars, bent by a matter made of their own absences.",
-  "description": "Every star in this series goes by a technical name, with nothing romantic about it: HD019308, BD+413306, G188-22, catalogue designations gathered in a spectral library as terms of reference. They are ordinary stars in the old sense of the word: they belong to an order and stand in a row.\n\nOn its way out, their light crossed the star’s atmosphere, and there matter held part of it back. Each atom takes only its own colours: hydrogen, calcium, sodium and iron leave thin lines where the light is missing. Then the light travelled for years, sometimes for millennia, to a telescope in orbit. A star’s spectrum is made of these absences.\n\nFrom the absences I build a transparent matter. Each line becomes a veil, as thick as the missing light, that crosses the image without ever closing. The star’s own light passes through it, divided into forty colours: where the matter gathers it, it kindles into filaments; where it scatters it, darkness remains; along the folds it opens into its colours, and the colours the star held back arrive fainter. The lines in the ultraviolet and the infrared stay invisible, yet they decide where the others fall.\n\nThe spectrum tells how much light arrives and of what colour, and is silent about how it moves. Quantity and colour belong to the star, the gesture of the light to my rule. Each work shows the light of a star that does not know it is being watched, bent by its own absences.",
+  "description": "Not all stars are alike. Most of us know a few because they are famous. The reality is that, although every star has a technical designation that identifies it, the vast majority remain anonymous to us, unknown. This work is based precisely on those stars.\n\nEach star in this series is identified by its technical designation, entirely devoid of romantic associations. A few examples: HD019308, BD+413306, G188-22. These are catalogue designations, gathered in a spectral library that serves as a reference archive. They are ordinary stars, in the old sense of the word: they belong to an order and stand in a row.\n\nAs it travels outward, the light from each star passes through its own atmosphere. The atmosphere acts as a kind of filter: some of the light makes it through, while some is absorbed by matter. What kind of matter? Hydrogen, calcium, sodium or iron, for example. Each of these elements is made up of atoms, which absorb only specific wavelengths.\n\nThe light emerging from the atmosphere carries traces of this process: wherever part of it has been absorbed, thin lines appear, corresponding to the missing wavelengths.\n\nThe light travels for years, sometimes for millennia, until it reaches an orbiting telescope, which captures it and analyses its spectrum, seeking to read the star from which it came. Above all, it reads what is missing. A star's spectrum is made up of these absences.\n\nFrom these absences, I have built a transparent matter. Each line becomes a veil, its thickness corresponding to the amount of missing light: a veil that crosses the image without ever closing it.\n\nThe star's light passes through it, divided into forty colours: where the matter gathers the light, it kindles into filaments; where it disperses it, darkness remains; along the folds, the light opens out into its colours, while the colours the star had absorbed arrive more faintly. The lines in the ultraviolet and infrared remain invisible, yet they determine the arrangement of all the others.\n\nThe spectrum tells us how much light arrives and what colour it is, but says nothing about how it moves. Quantity and colour belong to the star; the gesture of light belongs to my rule. Each work reveals the light of a star that does not know it is being observed, bent by its own absences.",
   "count_note": "",
   "status": "published",
   "works": [
@@ -31,7 +31,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "g115-58-r3qb",
@@ -42,7 +43,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "hd031219-im87",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "hd147550-znyu",
@@ -64,7 +67,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "hd185351-32bj",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "hd212516-o18m",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }

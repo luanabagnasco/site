@@ -7,7 +7,7 @@
   "ongoing": false,
   "location": "",
   "technique": "Algorithmic sampling of a phone camera roll",
-  "medium": "Archival pigment print",
+  "medium": "Archival Pigment Print",
   "formats": [
     {
       "width": 50,
@@ -18,7 +18,7 @@
   "edition": "5 + 2 AP",
   "works_total": 12,
   "tagline": "Every photograph of one year, reduced to a few real pixels, month by month.",
-  "description": "In 2026 my phone kept nearly seven thousand photographs: skies, water, screenshots, work meetings, the same thing taken twenty times in a row and never looked at again. I took all of them, without choosing, and from each one I kept only a few pixels, picked at random, real, in their original colour.\n\nEvery photograph takes the same space as the others in its month and becomes a thin band, in the order it was taken. A month becomes a panel, and the year becomes twelve panels joined into a single strip.\n\nWhat remains is the colour of ordinary days, grey, beige, brown, crossed now and then by a blue or a red that nobody chose and that sits exactly where it happened. Where I kept photographing something, the bands close into a block; where I photographed little, they widen.\n\n*A Common Year* is an ordinary year of an ordinary person. The calendar calls it that too: a common year, three hundred and sixty-five days.",
+  "description": "In 2026, my phone held nearly seven thousand photographs: skies, water, screenshots, work meetings, the same thing photographed twenty times in a row and never looked at again.\n\nI decided to take them all, without making any selections, but from each one I kept only a handful of pixels, chosen entirely at random, true to their original colour. A distillation of each photograph. Then I lined them all up.\n\nEach photograph occupies the same amount of space as the others within its month and becomes a thin band, arranged in the order in which it was taken. Each month becomes a panel; the year is therefore made up of twelve panels. Each panel consists of row upon row of lines (or pixels) of “colour”.\n\nWhat remains is the colour of ordinary days. Grey, beige, brown, interrupted only now and then by a blue or a red (because that day I photographed something else, I was travelling, or some small detail caught me by surprise). But this is a selection that no one has made, and each colour remains exactly where it occurred. Where I kept photographing something, the bands draw together into a block; where I took few photographs, they spread out.\n\n*A Common Year* is an ordinary year in the life of an ordinary person. The calendar calls it that too: a common year, three hundred and sixty-five days.",
   "count_note": "",
   "status": "published",
   "works": [
@@ -31,7 +31,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "a-common-year-february",
@@ -42,7 +43,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "a-common-year-march",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "a-common-year-april",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "a-common-year-august",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "a-common-year-september",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }

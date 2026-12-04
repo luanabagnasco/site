@@ -1,13 +1,13 @@
 {
   "title": "Mirror Mirror",
   "cycle": "origins",
-  "order": 6,
+  "order": 3,
   "year_start": 2025,
   "year_end": null,
   "ongoing": false,
   "location": "Basel",
   "technique": "Digital photography, post-production",
-  "medium": "Archival pigment print",
+  "medium": "Archival Pigment Print",
   "formats": [
     {
       "width": 50,
@@ -31,7 +31,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "mirror00007-xha7",
@@ -42,7 +43,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "mirror00001-tr6n",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "mirror00003-64d0",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "mirror00005-o8f8",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "mirror00006-5nkf",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }
