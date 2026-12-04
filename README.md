@@ -22,6 +22,7 @@ src/
     cycles/<slug>.json
     about/about.json
     statement/statement.md testo della pagina Statement
+    privacy/privacy.md   testo della pagina Privacy (link nel piè di pagina)
   layouts/Base.astro     struttura comune di ogni pagina
   components/            intestazione, piè di pagina, copertine, indice di Research
   pages/                 una rotta per tipo di pagina
@@ -50,5 +51,5 @@ npm run import -- <export.json> <cartella-immagini>
 
 - Solo HTML e CSS generati in build. Nessun JavaScript lato browser, nessun cookie, nessun modulo. L'unico script è quello di Cloudflare Web Analytics, aggiunto da Cloudflare.
 - Font IBM Plex in self-hosting. Immagini responsive (AVIF/WebP) generate in build, senza metadati.
-- Indirizzi stabili: `/work/<serie>/<opera>/`, `/projects/<progetto>/`, `/research/<testo>/`, `/statement/`, `/about/`.
+- Indirizzi stabili: `/work/<serie>/<opera>/`, `/projects/<progetto>/`, `/research/<testo>/`, `/statement/`, `/about/`, `/privacy/`.
 - Accessibilità WCAG 2.2 AA; HTML valido.
