@@ -33,7 +33,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "cotton00002-5d4y",
@@ -46,7 +48,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "cotton00005-nuxf",
@@ -59,7 +63,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "cotton00007-p5vh",
@@ -72,7 +78,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "cotton00008-l6pv",
@@ -85,7 +93,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "cotton00010-5v3v",
@@ -98,12 +108,15 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     }
   ],
   "social": {
     "enabled": true,
     "text": "The Magazzini del Cotone in Genoa have already been transformed. The trees beside them hold every stage of change at once: bare branches, waiting buds, full leaves.",
     "hashtags": ""
-  }
+  },
+  "credit_note": ""
 }

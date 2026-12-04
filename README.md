@@ -47,9 +47,13 @@ npm run validate  validazione HTML
 npm run import -- <export.json> <cartella-immagini>
 ```
 
+## Crediti delle immagini di origine
+
+Per le serie costruite su immagini altrui (es. The Broken Sky, telescopi spaziali): `credit_note` della serie e `credit` / `source_url` di ogni opera, dal compilatore. Il credito compare nella pagina dell'opera; l'elenco dei crediti e la nota nella pagina della serie.
+
 ## Dati per i social
 
-Ogni `series.json` contiene anche `social` (`enabled`, `text`, `hashtags`) e, per ogni opera, `social` (sì/no). Non compaiono sul sito: li legge l'automatismo della repo `luanabagnasco/social`. Se l'export contiene una serie già `published`, `import.mjs` aggiorna solo questi dati, senza toccare testi e immagini.
+Ogni `series.json` contiene anche `social` (`enabled`, `text`, `hashtags`) e, per ogni opera, `social` (sì/no). Non compaiono sul sito: li legge l'automatismo della repo `luanabagnasco/social`. Se l'export contiene una serie già `published`, `import.mjs` aggiorna solo questi dati e i crediti, senza toccare testi e immagini.
 
 ## Principi
 

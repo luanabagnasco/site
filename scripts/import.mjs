@@ -81,14 +81,22 @@ const socialOf = (s) => ({
 for (const [id, s] of Object.entries(data.series ?? {})) {
   const dir = join(ROOT, 'series', id);
   if (s.status === 'withdraw') { await rm(dir, { recursive: true, force: true }); report.push(`ritirata: serie ${id}`); continue; }
-  // Serie già pubblicata e presente nell'export: si aggiornano solo i dati social, senza toccare testi e immagini.
+  // Serie già pubblicata e presente nell'export: si aggiornano solo dati social e crediti, senza toccare testi e immagini.
   if (s.status === 'published' && existsSync(join(dir, 'series.json'))) {
     const cur = JSON.parse(await readFile(join(dir, 'series.json'), 'utf8'));
-    const flags = new Map((s.works ?? []).map((w) => [w.key, w.social !== false]));
-    const next = { ...cur, social: socialOf(s), works: cur.works.map((w) => ({ ...w, social: flags.get(w.key) ?? true })) };
+    const src = new Map((s.works ?? []).map((w) => [w.key, w]));
+    const next = {
+      ...cur,
+      credit_note: clean(s.credit_note),
+      social: socialOf(s),
+      works: cur.works.map((w) => {
+        const o = src.get(w.key) ?? {};
+        return { ...w, social: o.social !== false, credit: clean(o.credit), source_url: clean(o.source_url) };
+      }),
+    };
     if (JSON.stringify(next) !== JSON.stringify(cur)) {
       await writeFile(join(dir, 'series.json'), json(next));
-      report.push(`dati social: serie ${id}`);
+      report.push(`dati social e crediti: serie ${id}`);
     }
     continue;
   }
@@ -108,6 +116,8 @@ for (const [id, s] of Object.entries(data.series ?? {})) {
       location: clean(w.location),
       formats: cleanFormats(w.formats),
       social: w.social !== false,
+      credit: clean(w.credit),
+      source_url: clean(w.source_url),
     });
   }
   await writeFile(join(dir, 'series.json'), json({
@@ -126,6 +136,7 @@ for (const [id, s] of Object.entries(data.series ?? {})) {
     tagline: clean(s.tagline),
     description: clean(s.description),
     count_note: clean(s.count_note),
+    credit_note: clean(s.credit_note),
     status: 'published',
     social: socialOf(s),
     works,

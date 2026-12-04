@@ -33,7 +33,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "mirror00007-xha7",
@@ -46,7 +48,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "mirror00001-tr6n",
@@ -59,7 +63,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "mirror00003-64d0",
@@ -72,7 +78,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "mirror00005-o8f8",
@@ -85,7 +93,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "mirror00006-5nkf",
@@ -98,12 +108,15 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     }
   ],
   "social": {
     "enabled": true,
     "text": "An office building in Basel, the one I pass through for work. I layered its glass façade until it turned into colour, and kept the images where its structure still comes back to the surface.",
     "hashtags": ""
-  }
+  },
+  "credit_note": ""
 }

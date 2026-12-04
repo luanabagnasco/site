@@ -46,6 +46,8 @@ const series = defineCollection({
       tagline: text,
       description: text,
       count_note: text,
+      // Nota sulle immagini di origine (es. «Original images reworked by the artist.»), mostrata nella pagina della serie.
+      credit_note: text,
       status,
       // Dati per i social (non mostrati sul sito): letti dall'automatismo di luanabagnasco/social.
       social: z
@@ -65,6 +67,9 @@ const series = defineCollection({
             location: text,
             formats: z.array(format).default([]),
             social: z.boolean().default(true),
+            // Credito dell'immagine di origine (es. NASA, ESA, STScI), mostrato nella pagina dell'opera.
+            credit: text,
+            source_url: text,
           }),
         )
         .min(1)

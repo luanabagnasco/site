@@ -49,7 +49,9 @@
           "unit": "cm"
         }
       ],
-      "social": true
+      "social": true,
+      "credit": "NASA, ESA, K. Stapelfeldt (NASA JPL), G. Kober (NASA/Catholic University of America)",
+      "source_url": ""
     },
     {
       "key": "thebrokensky-00018-nest-uwc3",
@@ -68,7 +70,9 @@
           "unit": "cm"
         }
       ],
-      "social": true
+      "social": true,
+      "credit": "NASA, ESA, CSA, STScI",
+      "source_url": ""
     },
     {
       "key": "thebrokensky-00017-rosetta-stone-05uh",
@@ -87,7 +91,9 @@
           "unit": "cm"
         }
       ],
-      "social": true
+      "social": true,
+      "credit": "NASA, ESA, STScI",
+      "source_url": ""
     },
     {
       "key": "thebrokensky-00022-the-orion-flower-j7dj",
@@ -106,7 +112,9 @@
           "unit": "cm"
         }
       ],
-      "social": true
+      "social": true,
+      "credit": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "source_url": ""
     },
     {
       "key": "thebrokensky-00029-into-the-nursery-drs0",
@@ -125,7 +133,9 @@
           "unit": "cm"
         }
       ],
-      "social": true
+      "social": true,
+      "credit": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "source_url": ""
     },
     {
       "key": "thebrokensky-00025-metamorphosis-cdbr",
@@ -144,12 +154,15 @@
           "unit": "cm"
         }
       ],
-      "social": true
+      "social": true,
+      "credit": "ESA/Hubble & NASA",
+      "source_url": ""
     }
   ],
   "social": {
     "enabled": true,
     "text": "Photographs from space telescopes, inverted until the sky comes down to earth: the dark of space turns pale, the stars become small dark marks, and the nebulae read like soil, stone and water.",
     "hashtags": ""
-  }
+  },
+  "credit_note": "Original images reworked by the artist."
 }

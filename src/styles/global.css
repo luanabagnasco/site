@@ -72,6 +72,7 @@ main { display: flex; flex-direction: column; gap: clamp(36px, 6vw, 72px); flex:
 .work .t { font-size: 20px; }
 .work .y { font: 12px var(--mono); color: var(--mute); }
 .work .d { grid-column: 1 / -1; font: 12px/1.8 var(--mono); color: var(--mute); margin-top: 6px; }
+.work .credit a { text-decoration: underline; text-underline-offset: 3px; }
 .pager { width: min(630px, 100%); align-self: center; display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 6px; font-size: 15px; }
 .pager a, .pager span { min-height: 44px; display: inline-flex; align-items: center; }
 .pager span { color: var(--mute); }
