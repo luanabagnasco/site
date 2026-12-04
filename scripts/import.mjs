@@ -71,9 +71,27 @@ await mkdir(join(ROOT, 'settings'), { recursive: true });
 const cleanFormats = (list) =>
   (list ?? []).filter((f) => f.width > 0 && f.height > 0).map((f) => ({ width: f.width, height: f.height, unit: f.unit || 'cm' }));
 
+// Dati per i social: non compaiono sul sito, li legge l'automatismo della repo luanabagnasco/social.
+const socialOf = (s) => ({
+  enabled: s.social_enabled !== false,
+  text: clean(s.social_text),
+  hashtags: clean(s.hashtags),
+});
+
 for (const [id, s] of Object.entries(data.series ?? {})) {
   const dir = join(ROOT, 'series', id);
   if (s.status === 'withdraw') { await rm(dir, { recursive: true, force: true }); report.push(`ritirata: serie ${id}`); continue; }
+  // Serie già pubblicata e presente nell'export: si aggiornano solo i dati social, senza toccare testi e immagini.
+  if (s.status === 'published' && existsSync(join(dir, 'series.json'))) {
+    const cur = JSON.parse(await readFile(join(dir, 'series.json'), 'utf8'));
+    const flags = new Map((s.works ?? []).map((w) => [w.key, w.social !== false]));
+    const next = { ...cur, social: socialOf(s), works: cur.works.map((w) => ({ ...w, social: flags.get(w.key) ?? true })) };
+    if (JSON.stringify(next) !== JSON.stringify(cur)) {
+      await writeFile(join(dir, 'series.json'), json(next));
+      report.push(`dati social: serie ${id}`);
+    }
+    continue;
+  }
   if (!PUBLISH.has(s.status)) continue;
   await fresh(dir);
   const works = [];
@@ -89,6 +107,7 @@ for (const [id, s] of Object.entries(data.series ?? {})) {
       technique: clean(w.technique),
       location: clean(w.location),
       formats: cleanFormats(w.formats),
+      social: w.social !== false,
     });
   }
   await writeFile(join(dir, 'series.json'), json({
@@ -108,6 +127,7 @@ for (const [id, s] of Object.entries(data.series ?? {})) {
     description: clean(s.description),
     count_note: clean(s.count_note),
     status: 'published',
+    social: socialOf(s),
     works,
   }));
   report.push(`serie: ${id} (${works.length} opere)`);

@@ -47,6 +47,10 @@ npm run validate  validazione HTML
 npm run import -- <export.json> <cartella-immagini>
 ```
 
+## Dati per i social
+
+Ogni `series.json` contiene anche `social` (`enabled`, `text`, `hashtags`) e, per ogni opera, `social` (sì/no). Non compaiono sul sito: li legge l'automatismo della repo `luanabagnasco/social`. Se l'export contiene una serie già `published`, `import.mjs` aggiorna solo questi dati, senza toccare testi e immagini.
+
 ## Principi
 
 - Solo HTML e CSS generati in build. Nessun JavaScript lato browser, nessun cookie, nessun modulo. L'unico script è quello di Cloudflare Web Analytics, aggiunto da Cloudflare.
