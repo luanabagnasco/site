@@ -18,8 +18,10 @@ const meta = [s.location, s.technique].filter(Boolean).join(' · ');
 const cover = s.works.find((w) => w.cover) ?? s.works[0];
 const credits = [...new Set(s.works.map((w) => w.credit).filter(Boolean))];
 const og = await getImage({ src: cover.image, width: 1200, format: 'jpg' });
+// Descrizione per motori di ricerca: la riga della serie, più che cosa è e di chi.
+const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years(s)}).`].filter(Boolean).join(' ');
 ---
-<Base title={s.title} description={s.tagline || undefined} active="Work" image={og.src}>
+<Base title={s.title} description={description} active="Work" image={og.src}>
   <div class="intro">
     <p class="lbl"><a href="/">WORK /</a></p>
     <h1>{s.title}</h1>

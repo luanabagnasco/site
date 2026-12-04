@@ -2,6 +2,8 @@
 import { getCollection, getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Cover from '../components/Cover.astro';
+import { paragraphs } from '../lib/format';
+import { SITE } from '../lib/site';
 
 const byOrder = <T extends { data: { order: number } }>(a: T, b: T) => a.data.order - b.data.order;
 const series = (await getCollection('series')).sort(byOrder);
@@ -23,10 +25,33 @@ const blocks: Block[] = [...cycleBlocks];
 if (standalone.length > 0) blocks.push({ kind: 'standalone', order: standaloneOrder, items: standalone });
 blocks.sort((a, b) => a.order - b.order || (a.kind === 'standalone' ? 1 : -1));
 
+// Descrizione per motori di ricerca e anteprime: la prima frase della bio (About).
+const about = await getEntry('about', 'about');
+const bioFirst = about ? paragraphs(about.data.bio)[0]?.replace(/\*/g, '').split(/(?<=\.)\s+(?=[A-Z])/)[0] : undefined;
+const home = new URL('/', Astro.site).href;
+// Dati strutturati (schema.org): il sito ufficiale della persona Luana Bagnasco.
+const structured = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': `${home}#website`, url: home, name: SITE.name, inLanguage: 'en', publisher: { '@id': `${home}#person` } },
+    {
+      '@type': 'Person',
+      '@id': `${home}#person`,
+      name: SITE.name,
+      url: home,
+      jobTitle: SITE.role,
+      description: bioFirst,
+      address: { '@type': 'PostalAddress', addressLocality: SITE.locality, addressCountry: SITE.country },
+      email: about ? `mailto:${about.data.email}` : undefined,
+      sameAs: [SITE.instagram],
+    },
+  ],
+};
+
 let first = true;
 const eager = () => { const e = first; first = false; return e; };
 ---
-<Base active="Work">
+<Base active="Work" description={bioFirst} structured={structured}>
   <h1>Work</h1>
   {blocks.map((b) =>
     b.kind === 'cycle' ? (
