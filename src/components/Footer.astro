@@ -1,14 +1,16 @@
 ---
-import { getEntry } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
 import { SITE } from '../lib/site';
 
 // L'email viene da About (compilatore): una sola fonte per tutto il sito.
 const about = await getEntry('about', 'about');
 if (!about) throw new Error('Manca src/content/about/about.json');
 const { email } = about.data;
+// Il link alla privacy compare solo quando la pagina è pubblicata.
+const hasPrivacy = (await getCollection('privacy')).length > 0;
 ---
 <footer class="site-footer">
-  <p>{SITE.copyright}</p>
+  <p>{SITE.copyright}{hasPrivacy && <> · <a href="/privacy/">Privacy</a></>}</p>
   <p class="links">
     <a href={`mailto:${email}`}>{email}</a>
     <a href={SITE.instagram} target="_blank" rel="noopener">Instagram</a>

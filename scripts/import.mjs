@@ -2,7 +2,7 @@
 //
 // Uso: node scripts/import.mjs <export.json> <cartella-immagini>
 //
-// <export.json> è il file «Esporta tutto» del compilatore: { cycles, settings, series, pages, texts, about, statement }.
+// <export.json> è il file «Esporta tutto» del compilatore: { cycles, settings, series, pages, texts, about, statement, privacy }.
 // Cicli e ordine della pagina Work si riscrivono sempre: un cambio d'ordine entra nella PR anche da solo.
 // <cartella-immagini> contiene le immagini degli asset del compilatore, una per file,
 // con nome uguale all'id dell'asset (es. 4a855361a0a5aff570c24bdac006c433.jpg).
@@ -180,6 +180,17 @@ if (PUBLISH.has(statement?.status)) {
   const head = Object.entries(fm).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n');
   await writeFile(join(ROOT, 'statement', 'statement.md'), `---\n${head}\n---\n\n${toMarkdown(statement.body)}\n`);
   report.push('statement');
+}
+
+// ---------- Privacy ----------
+// Pagina singola, linkata dal piè di pagina: si pubblica e si modifica, non si ritira.
+const privacy = data.privacy?.main;
+if (PUBLISH.has(privacy?.status)) {
+  await mkdir(join(ROOT, 'privacy'), { recursive: true });
+  const fm = { updated: clean(privacy.updated), status: 'published' };
+  const head = Object.entries(fm).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n');
+  await writeFile(join(ROOT, 'privacy', 'privacy.md'), `---\n${head}\n---\n\n${toMarkdown(privacy.body)}\n`);
+  report.push('privacy');
 }
 
 console.log(report.length ? report.join('\n') : 'Niente da importare: nessun contenuto «ready», «modified» o «withdraw».');

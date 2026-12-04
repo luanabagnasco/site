@@ -132,6 +132,15 @@ const statement = defineCollection({
   }),
 });
 
+// Privacy: una pagina sola, linkata solo dal piè di pagina.
+const privacy = defineCollection({
+  loader: glob({ pattern: 'privacy.md', base: './src/content/privacy' }),
+  schema: z.object({
+    updated: z.string().min(1),
+    status,
+  }),
+});
+
 const settings = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/settings' }),
   schema: z.object({
@@ -140,4 +149,4 @@ const settings = defineCollection({
   }),
 });
 
-export const collections = { cycles, series, projects, texts, about, statement, settings };
+export const collections = { cycles, series, projects, texts, about, statement, privacy, settings };

@@ -8,6 +8,7 @@ export const GET: APIRoute = async ({ site }) => {
   const projects = await getCollection('projects');
   const texts = await sortedTexts();
   const hasStatement = (await getCollection('statement')).length > 0;
+  const hasPrivacy = (await getCollection('privacy')).length > 0;
   const paths = [
     '/',
     ...series.flatMap((s) => [`/work/${s.id}/`, ...s.data.works.map((w) => `/work/${s.id}/${w.key}/`)]),
@@ -17,6 +18,7 @@ export const GET: APIRoute = async ({ site }) => {
     ...allTags(texts).map((t) => `/research/tag/${tagSlug(t)}/`),
     ...(hasStatement ? ['/statement/'] : []),
     '/about/',
+    ...(hasPrivacy ? ['/privacy/'] : []),
   ];
   const body =
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

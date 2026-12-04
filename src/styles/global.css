@@ -110,6 +110,8 @@ main { display: flex; flex-direction: column; gap: clamp(36px, 6vw, 72px); flex:
 .article .text p { margin: 0 0 1.1em; }
 .article .text h2 { font-size: 22px; font-weight: 500; margin: 1.6em 0 0.6em; }
 .article .text sup a { text-decoration: none; }
+.article .updated { margin: 0; font: 12px var(--mono); color: var(--mute); }
+.privacy .text a { text-decoration: underline; text-underline-offset: 4px; }
 .article .text .footnotes, .article .text section[data-footnotes] { border-top: 1px solid var(--line); margin-top: 2em; padding-top: 20px; font-size: 14px; line-height: 1.6; color: var(--mute); }
 .article .text .footnotes h2, .article .text section[data-footnotes] h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 

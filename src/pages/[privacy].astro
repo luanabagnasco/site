@@ -1,0 +1,26 @@
+---
+// Pagina Privacy: /privacy/. Viene generata solo quando la privacy è pubblicata
+// (src/content/privacy/privacy.md); prima la pagina e il link nel piè di pagina non esistono.
+// Non è nel menu: la si raggiunge dal piè di pagina.
+import type { GetStaticPaths } from 'astro';
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { firstSentence } from '../lib/format';
+
+export const getStaticPaths = (async () => {
+  const entry = await getEntry('privacy', 'privacy');
+  return entry ? [{ params: { privacy: 'privacy' }, props: { entry } }] : [];
+}) satisfies GetStaticPaths;
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<Base title="Privacy" description={firstSentence(entry.body ?? '')}>
+  <article class="article privacy">
+    <header class="top">
+      <h1>Privacy</h1>
+      <p class="updated">Last updated: {entry.data.updated}</p>
+    </header>
+    <div class="text"><Content /></div>
+  </article>
+</Base>
