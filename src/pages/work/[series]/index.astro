@@ -19,9 +19,22 @@ const cover = s.works.find((w) => w.cover) ?? s.works[0];
 const credits = [...new Set(s.works.map((w) => w.credit).filter(Boolean))];
 const og = await getImage({ src: cover.image, width: 1200, format: 'jpg' });
 // Descrizione per motori di ricerca: la riga della serie, più che cosa è e di chi.
+const home = new URL('/', Astro.site).href;
+// Dati strutturati (schema.org): la serie, con autrice e opere.
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWorkSeries',
+  name: s.title,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  image: new URL(og.src, Astro.site).href,
+  description: s.tagline || undefined,
+  creator: { '@type': 'Person', '@id': `${home}#person`, name: 'Luana Bagnasco', url: home },
+  startDate: String(s.year_start),
+  hasPart: s.works.map((w) => ({ '@type': 'VisualArtwork', name: w.title, url: new URL(`/work/${entry.id}/${w.key}/`, Astro.site).href })),
+};
 const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years(s)}).`].filter(Boolean).join(' ');
 ---
-<Base title={s.title} description={description} active="Work" image={og.src}>
+<Base title={s.title} description={description} active="Work" image={og.src} structured={structured}>
   <div class="intro">
     <p class="lbl"><a href="/">WORK /</a></p>
     <h1>{s.title}</h1>
