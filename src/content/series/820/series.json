@@ -33,7 +33,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "820-low-a-fake-bamboo-page-00001-vkqe",
@@ -46,7 +48,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "820-low-afternoon-in-basel-page-0001-0246",
@@ -59,7 +63,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "820-low-february-morning-page-00001-u2xv",
@@ -72,7 +78,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "820-low-later-that-monday-page-00001-y2z0",
@@ -85,7 +93,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "820-low-the-office-window-page-00001-5ryv",
@@ -98,12 +108,15 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     }
   ],
   "social": {
     "enabled": true,
     "text": "Sunlight takes about eight minutes and twenty seconds to reach us. In *820* I photographed it inside the rooms where I live and work: shadows and patches of light arriving from a moment already gone.",
     "hashtags": ""
-  }
+  },
+  "credit_note": ""
 }

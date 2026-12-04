@@ -33,7 +33,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "reticoli-4565",
@@ -46,7 +48,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "reticoli-7337",
@@ -59,7 +63,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "reticoli-8942",
@@ -72,7 +78,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "reticoli-9948",
@@ -85,7 +93,9 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     },
     {
       "key": "reticoli-9949",
@@ -98,12 +108,15 @@
       "technique": "",
       "location": "",
       "formats": [],
-      "social": true
+      "social": true,
+      "credit": "",
+      "source_url": ""
     }
   ],
   "social": {
     "enabled": true,
     "text": "Every point of a sky photograph looks for the easiest way down. Where the light speaks, the paths become rivers; where it falls silent, my rule draws all the possible paths side by side, in grey.",
     "hashtags": ""
-  }
+  },
+  "credit_note": ""
 }

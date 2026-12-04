@@ -32,6 +32,9 @@ const og = await getImage({ src: w.image, width: 1200, format: 'jpg' });
       <span class="t">{w.title}</span>
       <span class="y">{w.year ?? years(s)}</span>
       <span class="d">{w.medium || s.medium}<br>{formats(w.formats.length ? w.formats : s.formats)}<br>Edition of {s.edition}</span>
+      {w.credit && (
+        <span class="d credit">Source image: {w.source_url ? <a href={w.source_url} rel="noopener" target="_blank">{w.credit}</a> : w.credit}{s.credit_note && <><br>{s.credit_note}</>}</span>
+      )}
     </figcaption>
   </figure>
   <nav class="pager" aria-label="Works in this series">

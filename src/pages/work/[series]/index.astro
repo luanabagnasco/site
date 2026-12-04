@@ -16,6 +16,7 @@ const s = entry.data;
 const count = s.count_note || `${s.works_total} works`;
 const meta = [s.location, s.technique].filter(Boolean).join(' · ');
 const cover = s.works.find((w) => w.cover) ?? s.works[0];
+const credits = [...new Set(s.works.map((w) => w.credit).filter(Boolean))];
 const og = await getImage({ src: cover.image, width: 1200, format: 'jpg' });
 ---
 <Base title={s.title} description={s.tagline || undefined} active="Work" image={og.src}>
@@ -26,6 +27,7 @@ const og = await getImage({ src: cover.image, width: 1200, format: 'jpg' });
     <p class="lbl">{years(s)} · {count}</p>
     <p class="lbl">{formats(s.formats)} · Edition of {s.edition}</p>
     {meta && <p class="lbl">{meta}</p>}
+    {credits.length > 0 && <p class="lbl">Source images: {credits.join('; ')}.{s.credit_note && ` ${s.credit_note}`}</p>}
   </div>
   <ul class="works">
     {s.works.map((w, i) => (
