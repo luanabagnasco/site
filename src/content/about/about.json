@@ -1,5 +1,5 @@
 {
-  "bio": "Luana Bagnasco (b. 1975) is an Italian visual artist and independent researcher living and working in Chiasso, Switzerland. With a background in computer science and statistics, she integrates system-driven logic into a practice spanning computational photography, artist books, and custom rule-based processes.\nHer research is grounded in the theoretical framework The Architecture of a Choice (2025), which investigates entropy, light, and human perception across physical and informational systems.\nHer work has been exhibited in solo and group shows across Switzerland and Italy, in collaboration with galleries and independent curatorial platforms.",
+  "bio": "Luana Bagnasco (b. 1975) is an Italian conceptual artist living and working in Chiasso, Switzerland. With a background in computer science and statistics, she integrates system-driven logic into a practice spanning computational photography, artist books, and custom rule-based processes.\nHer research is grounded in the theoretical framework The Architecture of a Choice (2025), which investigates entropy, light, and human perception across physical and informational systems.\nHer work has been exhibited in solo and group shows across Switzerland and Italy, in collaboration with galleries and independent curatorial platforms.",
   "email": "studio@luanabagnasco.ch",
   "instagram": "https://www.instagram.com/luanabagnascoart",
   "status": "published",
@@ -27,7 +27,7 @@
     },
     {
       "year": 2026,
-      "title": "YouNique Boutique Fair of Arts",
+      "title": "YouNique Boutique Fair of Arts (Solo Booth)",
       "type": "fair",
       "venue": "Villa Ciani",
       "city": "Lugano"
@@ -93,7 +93,7 @@
     {
       "year": 2025,
       "citation": "Bagnasco, L. *The Architecture of a Choice: A Framework for Order Against Chaos in Artistic Practice.* Zenodo.",
-      "url": "https://doi.org/10.5281/zenodo.17507953"
+      "url": "https://doi.org/10.5281/zenodo.17523879"
     }
   ]
 }

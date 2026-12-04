@@ -18,7 +18,7 @@
   "edition": "5 + 1 AP",
   "works_total": 95,
   "tagline": "One ultraviolet photon, from the sky to the skin, drawn as a single white line.",
-  "description": "In 1800 William Herschel set a thermometer beyond the red, where the eye saw nothing, and the mercury rose. A year later, in Jena, Johann Wilhelm Ritter searched beyond the violet and watched silver chloride darken there faster than under any colour. That light is ultraviolet. Every day it crosses the sky and reaches our skin, and our eye, shielded by its lens, lets it pass unseen.\n\nPaul Klee wrote that art makes visible. In this series I take the sentence literally. An algorithm I wrote follows a single photon from the sun to the skin along a Lévy flight, a random walk of long straight crossings and dense clusters of tiny steps. Each image is born from a wavelength between 280 and 400 nanometres, and the wavelength sets the laws of the journey: shorter waves bounce through the sky many more times, and some are stopped before they reach the ground. The leaps grow shorter until, in the skin, where light begins to act, the motion turns minute and closes in a knot.\n\nThe path is drawn in white on a blue field, the blue of the sky and of the cyanotype, which gave its name to blueprints, technical drawings in white lines on blue. The works have no top or bottom, and each carries its wavelength in its title. The light stays beyond the eye; what appears is its path, a journey that happens every day, wherever light falls, and that no one has ever seen.",
+  "description": "Blueprints: how many of us have seen a work made using this technique, which relies on a photosensitive reaction to produce its characteristic white lines against a deep blue background? The technique was invented in 1842 by Sir John Herschel. Its story begins with his father, William Herschel: in 1800 he placed a thermometer beyond the red, where the eye could see nothing, and the mercury rose. A year later, in Jena, Johann Wilhelm Ritter looked beyond the violet and observed that silver chloride darkened there more rapidly than under any other colour. That light is ultraviolet. Every day, ultraviolet radiation crosses the sky and reaches our skin, while our eye, protected by its lens, allows it to pass without seeing it.\n\nPaul Klee wrote that art makes visible. In this series, I take that statement literally. I have written an algorithm that follows a single photon on its journey from the Sun to our skin along a Lévy flight: a random walk made up of long, straight crossings and dense clusters of tiny steps.\n\nEach image originates from a wavelength between 280 and 400 nanometres — the range corresponding to ultraviolet radiation within the electromagnetic spectrum — and the wavelength therefore determines the laws governing the journey: shorter wavelengths bounce through the sky many more times, and some are stopped before reaching the ground. The leaps grow progressively shorter until, within the skin, where light begins to act, the motion becomes infinitesimal and gathers into a knot. It is rather like throwing a small ball into an enormous funnel: at first it bounces around at random, here and there; then, little by little, its path narrows.\n\nThe path I trace is drawn in white against a blue field. The blue is the sky's blue — the same blue as in cyanotype, the process that gave blueprints their name.\n\nThe works have neither a top nor a bottom, and each bears its own wavelength in the title. The light remains beyond the threshold of the eye; what becomes visible is only its path, a journey that takes place every day, wherever light reaches, and that no one has ever seen.",
   "count_note": "",
   "status": "published",
   "works": [
@@ -31,7 +31,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "blueprint-05-365-9nm-s5278744-9eez",
@@ -42,7 +43,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "blueprint-05-387-7w9t",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "blueprint-07-333-3owc",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "blueprint-10-339-4nm-s11712195-0pkg",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "blueprint-11-309-952g",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }

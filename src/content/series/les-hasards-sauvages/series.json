@@ -7,7 +7,7 @@
   "ongoing": false,
   "location": "",
   "technique": "Algorithmic process",
-  "medium": "Print on Dibond",
+  "medium": "Archival Pigment Print on Dibond",
   "formats": [
     {
       "width": 80,
@@ -18,7 +18,7 @@
   "edition": "3 + 1 AP",
   "works_total": 192,
   "tagline": "Windows onto computed worlds where a few immense events decide everything.",
-  "description": "Mandelbrot called it *hasard sauvage*, wild randomness: the chance of floods and markets, where a single event can outweigh all the others together. A mind raised on ordinary years files such events among the impossible, and notices them only when they arrive.\n\nI built worlds that obey this law and opened windows onto them. In each world a few immense events decide the shape of everything else, and a single threshold divides black from white. I keep a window only when no form fits inside it whole, when every mass and every void touches the edge and carries on beyond it.\n\nWhat stays on the sheet is the margin of an event too large to be contained: the curve of a mass whose centre lies elsewhere, the narrow waist between two distant forces, a small form slipping out at a corner. How large these fragments are in their world remains unknown, and I choose to leave it so.",
+  "description": "Mandelbrot called it *hasard sauvage*, wild randomness: in a context of predictability, the unpredictable and incalculable suddenly emerge — the chance of flash floods or certain market fluctuations. The data had not predicted them. A single event of this kind can outweigh all the others combined.\n\nThe human mind, accustomed to sequences of ordinary years, regards such events as “impossible things” (they will never happen) and files them away. They cease to exist. Yet we become aware of them again when they occur, without being able to explain them.\n\nI have built worlds that obey this law and opened windows onto them. In each world, a few immense events determine the shape of everything else, and a single threshold divides black from white. I keep a window only when no form fits inside it whole, when every mass and every void touches the edge and carries on beyond it.\n\nWhat remains on the sheet is the margin of an event too large to be contained: the curve of a mass whose centre lies elsewhere, the narrow waist between two distant forces, a small form slipping out at a corner. We do not know how large these fragments are in the world to which they belong, and I choose to leave it that way.",
   "count_note": "",
   "status": "published",
   "works": [
@@ -31,7 +31,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "10595870-02",
@@ -42,7 +43,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "14078362-06",
@@ -53,7 +55,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "1621313-07",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "3637365-17",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     },
     {
       "key": "5178126-17",
@@ -86,7 +91,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "formats": []
     }
   ]
 }
