@@ -37,7 +37,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "123643-8-012",
@@ -49,7 +50,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "123644-7-014",
@@ -61,7 +63,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "123643-7-014",
@@ -73,7 +76,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "123642-7-014",
@@ -85,7 +89,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "123642-8-012",
@@ -97,7 +102,13 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     }
-  ]
+  ],
+  "social": {
+    "enabled": true,
+    "text": "One rule, given to every sky in my archive. In a few steps, membranes and rings grow out of the light of the clouds: forms that were there and could not be seen.",
+    "hashtags": ""
+  }
 }

@@ -31,7 +31,8 @@
       "cover": true,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "social": true
     },
     {
       "key": "plate-10",
@@ -42,7 +43,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "social": true
     },
     {
       "key": "plate-11",
@@ -53,7 +55,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "social": true
     },
     {
       "key": "plate-17",
@@ -64,7 +67,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "social": true
     },
     {
       "key": "plate-18",
@@ -75,7 +79,8 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "social": true
     },
     {
       "key": "plate-26",
@@ -86,7 +91,13 @@
       "cover": false,
       "medium": "",
       "technique": "",
-      "location": ""
+      "location": "",
+      "social": true
     }
-  ]
+  ],
+  "social": {
+    "enabled": true,
+    "text": "The world is not extraordinary. *The Entropic Book Vol. 1* gathers the noise of the ordinary in fifty-four plates in black and white, and waits for the rare event to appear.",
+    "hashtags": ""
+  }
 }

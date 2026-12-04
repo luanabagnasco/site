@@ -32,7 +32,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "g115-58-r3qb",
@@ -44,7 +45,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hd031219-im87",
@@ -56,7 +58,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hd147550-znyu",
@@ -68,7 +71,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hd185351-32bj",
@@ -80,7 +84,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hd212516-o18m",
@@ -92,7 +97,13 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     }
-  ]
+  ],
+  "social": {
+    "enabled": true,
+    "text": "Each star in *Ordinary Stars* has a number instead of a name. From the lines where its light is missing I build a transparent matter, and let the star’s own light pass through it, bent by its own absences.",
+    "hashtags": ""
+  }
 }

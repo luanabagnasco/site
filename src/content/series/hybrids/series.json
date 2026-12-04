@@ -32,7 +32,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hybrid006-e456",
@@ -44,7 +45,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hybrid011-2-1qtu",
@@ -56,7 +58,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hybrid0014-2-3yvx",
@@ -68,7 +71,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hybrid017-eedm",
@@ -80,7 +84,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "hybrid0032-2-4anp",
@@ -92,7 +97,13 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     }
-  ]
+  ],
+  "social": {
+    "enabled": true,
+    "text": "A *Hybrid* is born when two Progenitors meet. I join them by hand until they can no longer be told apart, and keep the offspring that carry something neither parent had.",
+    "hashtags": ""
+  }
 }

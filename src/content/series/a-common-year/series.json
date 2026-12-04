@@ -32,7 +32,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "a-common-year-february",
@@ -44,7 +45,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "a-common-year-march",
@@ -56,7 +58,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "a-common-year-april",
@@ -68,7 +71,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "a-common-year-august",
@@ -80,7 +84,8 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     },
     {
       "key": "a-common-year-september",
@@ -92,7 +97,13 @@
       "medium": "",
       "technique": "",
       "location": "",
-      "formats": []
+      "formats": [],
+      "social": true
     }
-  ]
+  ],
+  "social": {
+    "enabled": true,
+    "text": "In 2026 my phone kept nearly seven thousand photographs. I took them all, kept a few random pixels from each, and laid them out in the order they were taken: twelve panels, one ordinary year.",
+    "hashtags": ""
+  }
 }

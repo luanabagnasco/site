@@ -47,6 +47,10 @@ const series = defineCollection({
       description: text,
       count_note: text,
       status,
+      // Dati per i social (non mostrati sul sito): letti dall'automatismo di luanabagnasco/social.
+      social: z
+        .object({ enabled: z.boolean().default(true), text: text, hashtags: text })
+        .default({ enabled: true, text: '', hashtags: '' }),
       works: z
         .array(
           z.object({
@@ -60,6 +64,7 @@ const series = defineCollection({
             technique: text,
             location: text,
             formats: z.array(format).default([]),
+            social: z.boolean().default(true),
           }),
         )
         .min(1)

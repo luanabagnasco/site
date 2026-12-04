@@ -48,7 +48,8 @@
           "height": 60,
           "unit": "cm"
         }
-      ]
+      ],
+      "social": true
     },
     {
       "key": "thebrokensky-00018-nest-uwc3",
@@ -66,7 +67,8 @@
           "height": 55,
           "unit": "cm"
         }
-      ]
+      ],
+      "social": true
     },
     {
       "key": "thebrokensky-00017-rosetta-stone-05uh",
@@ -84,7 +86,8 @@
           "height": 50,
           "unit": "cm"
         }
-      ]
+      ],
+      "social": true
     },
     {
       "key": "thebrokensky-00022-the-orion-flower-j7dj",
@@ -102,7 +105,8 @@
           "height": 50,
           "unit": "cm"
         }
-      ]
+      ],
+      "social": true
     },
     {
       "key": "thebrokensky-00029-into-the-nursery-drs0",
@@ -120,7 +124,8 @@
           "height": 50,
           "unit": "cm"
         }
-      ]
+      ],
+      "social": true
     },
     {
       "key": "thebrokensky-00025-metamorphosis-cdbr",
@@ -138,7 +143,13 @@
           "height": 100,
           "unit": "cm"
         }
-      ]
+      ],
+      "social": true
     }
-  ]
+  ],
+  "social": {
+    "enabled": true,
+    "text": "Photographs from space telescopes, inverted until the sky comes down to earth: the dark of space turns pale, the stars become small dark marks, and the nebulae read like soil, stone and water.",
+    "hashtags": ""
+  }
 }
