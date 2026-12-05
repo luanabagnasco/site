@@ -37,9 +37,13 @@ export const years = (s: SeriesYears): string => {
 
 const n = (x: number) => String(Number(x.toFixed(2)));
 
-/** «30 × 40 cm · 60 × 80 cm» */
+/** Misure con la convenzione delle gallerie, altezza × larghezza: «40 × 30 cm · 80 × 60 cm».
+ *  Nei dati restano larghezza e altezza vere. */
 export const formats = (f: { width: number; height: number; unit: string }[]): string =>
-  f.map((x) => `${n(x.width)} × ${n(x.height)} ${x.unit}`).join(' · ');
+  f.map((x) => `${n(x.height)} × ${n(x.width)} ${x.unit}`).join(' · ');
+
+/** Edizione: «Edition of 5 + 1 AP»; una dicitura libera (es. «20 prototype copies») resta com'è. */
+export const edition = (e: string): string => (/^\d+(\s*\+\s*\d+\s*AP)?$/i.test(e.trim()) ? `Edition of ${e.trim()}` : e.trim());
 
 /** Indirizzo visibile di un link: senza protocollo né barra finale. */
 export const bareUrl = (u: string): string => u.replace(/^https?:\/\//, '').replace(/\/$/, '');

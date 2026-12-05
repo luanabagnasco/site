@@ -47,6 +47,10 @@ npm run validate  validazione HTML
 npm run import -- <export.json> <cartella-immagini>
 ```
 
+## Misure ed edizioni
+
+Nei dati ogni formato ha larghezza e altezza vere (`width`, `height`). Sul sito si scrivono con la convenzione delle gallerie, **altezza × larghezza** (`formats()` in `src/lib/format.ts`). L'edizione diventa «Edition of 5 + 1 AP»; una dicitura libera come «20 prototype copies» resta com'è.
+
 ## Crediti delle immagini di origine
 
 Per le serie costruite su immagini altrui (es. The Broken Sky, telescopi spaziali): `credit_note` della serie e `credit` / `source_url` di ogni opera, dal compilatore. Il credito compare nella pagina dell'opera; l'elenco dei crediti e la nota nella pagina della serie.
