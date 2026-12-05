@@ -65,3 +65,14 @@ export const citation = (c: string): string => inline(c.replace(/^Bagnasco,\s*L\
 /** Raggruppa righe per anno, mantenendo l'ordine. */
 export const byYear = <T extends { year: number }>(rows: T[]) =>
   rows.map((r, i) => ({ row: r, showYear: i === 0 || rows[i - 1].year !== r.year }));
+
+// Periodo di un'istanza, solo mesi, in inglese: «May 2026», «March – April 2027»,
+// «December 2026 – January 2027». L'anno si ripete solo se cambia.
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const ym = (v: string) => { const [y, m] = v.split('-').map(Number); return { y, m: MONTHS[m - 1] }; };
+export const monthRange = (start: string, end = ''): string => {
+  const a = ym(start);
+  if (!end || end === start) return `${a.m} ${a.y}`;
+  const b = ym(end);
+  return a.y === b.y ? `${a.m} – ${b.m} ${b.y}` : `${a.m} ${a.y} – ${b.m} ${b.y}`;
+};

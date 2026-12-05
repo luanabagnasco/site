@@ -127,6 +127,10 @@ main { display: flex; flex-direction: column; gap: clamp(36px, 6vw, 72px); flex:
 .cv li.new-year:not(:first-child) { margin-top: 12px; }
 .cv .yr { font: 13px var(--mono); color: var(--mute); padding-top: 3px; }
 .cv a { text-decoration: underline; text-underline-offset: 4px; }
+/* Istanze (pagine progetto): stessa grafica del CV, colonna della data più larga. */
+.instances { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 24px; }
+.instances li { grid-template-columns: 15em minmax(0, 1fr); }
+.instances strong { font-weight: 500; }
 
 /* ---------- 404 ---------- */
 .notfound { display: flex; flex-direction: column; gap: 20px; max-width: 680px; }
@@ -139,6 +143,8 @@ main { display: flex; flex-direction: column; gap: clamp(36px, 6vw, 72px); flex:
 }
 @media (max-width: 700px) {
   .two-col, .figures, .cv section { grid-template-columns: 1fr; }
+  .instances, .instances li { grid-template-columns: 1fr; }
+  .instances li { gap: 2px; }
   .aside { padding-top: 0; }
   .entry a { grid-template-columns: 1fr; row-gap: 6px; }
   .entry .tg { text-align: left; }
