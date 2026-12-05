@@ -57,7 +57,7 @@ const ogImage = preview ? new URL(preview, Astro.site).href : undefined;
     <link rel="sitemap" href="/sitemap.xml">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content={SITE.name}>
-    <meta property="og:title" content={title ?? SITE.name}>
+    <meta property="og:title" content={fullTitle}>
     <meta property="og:description" content={description}>
     <meta property="og:url" content={canonical.href}>
     {ogImage && <meta property="og:image" content={ogImage}>}
