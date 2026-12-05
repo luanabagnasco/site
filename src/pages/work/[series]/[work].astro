@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { Picture, getImage } from 'astro:assets';
 import Base from '../../../layouts/Base.astro';
 import { formats, years } from '../../../lib/format';
+import { SITE } from '../../../lib/site';
 
 export const getStaticPaths = (async () => {
   const series = await getCollection('series');
@@ -21,9 +22,29 @@ const next = s.works[index + 1];
 const base = `/work/${entry.id}/`;
 const og = await getImage({ src: w.image, width: 1200, format: 'jpg' });
 // Descrizione per motori di ricerca: l'immagine descritta, poi titolo, serie e autrice.
+const home = new URL('/', Astro.site).href;
+const fmts = w.formats.length ? w.formats : s.formats;
+const size = (v: number, unit: string) => ({ '@type': 'Distance', name: `${v} ${unit}` });
+// Dati strutturati (schema.org): l'opera, con autrice, anno, tecnica, misure (primo formato) ed edizione.
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'VisualArtwork',
+  name: w.title,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  image: new URL(og.src, Astro.site).href,
+  description: w.alt || s.tagline || undefined,
+  creator: { '@type': 'Person', '@id': `${home}#person`, name: SITE.name, url: home },
+  dateCreated: String(w.year ?? s.year_start),
+  artMedium: w.medium || s.medium,
+  artform: w.technique || s.technique || undefined,
+  width: fmts[0] ? size(fmts[0].width, fmts[0].unit) : undefined,
+  height: fmts[0] ? size(fmts[0].height, fmts[0].unit) : undefined,
+  artEdition: s.edition || undefined,
+  isPartOf: { '@type': 'CreativeWorkSeries', name: s.title, url: new URL(`/work/${entry.id}/`, Astro.site).href },
+};
 const description = [w.alt || s.tagline, `${w.title}, from the series ${s.title} by Luana Bagnasco.`].filter(Boolean).map((x) => x.replace(/\.?$/, '.')).join(' ');
 ---
-<Base title={`${w.title} — ${s.title}`} description={description} active="Work" image={og.src}>
+<Base title={`${w.title} — ${s.title}`} description={description} active="Work" image={og.src} structured={structured}>
   <nav class="crumb" aria-label="Breadcrumb">
     <span><a href="/">WORK</a> / <a href={base}>{s.title.toUpperCase()}</a> /</span>
     <span>{index + 1} / {s.works.length}</span>
