@@ -96,6 +96,16 @@ const projects = defineCollection({
         .array(z.object({ image: image(), alt: text, caption: text }))
         .max(4)
         .default([]),
+      // Istanze (es. What Do You See?): solo mesi, AAAA-MM; fine facoltativa.
+      instances: z
+        .array(z.object({
+          start: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/),
+          end: z.string().regex(/^(\d{4}-(0[1-9]|1[0-2]))?$/).default(''),
+          city: z.string().min(1),
+          event: z.string().min(1),
+          space: text,
+        }))
+        .default([]),
     }),
 });
 

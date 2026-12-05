@@ -3,7 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { bareUrl, inline, paragraphs } from '../../lib/format';
+import { bareUrl, inline, monthRange, paragraphs } from '../../lib/format';
 
 export const getStaticPaths = (async () => {
   const projects = await getCollection('projects');
@@ -15,6 +15,8 @@ const { entry } = Astro.props;
 const p = entry.data;
 const label = p.url_label || (p.url ? bareUrl(p.url) : '');
 const first = paragraphs(p.body)[0]?.replace(/\*/g, '');
+// Istanze dalla più recente.
+const instances = [...p.instances].sort((a, b) => b.start.localeCompare(a.start));
 const og = p.images[0] ? await getImage({ src: p.images[0].image, width: 1200, format: 'jpg' }) : undefined;
 ---
 <Base title={p.title} description={first} active={p.nav_label} image={og?.src} imageAlt={p.images[0]?.alt || undefined}>
@@ -31,6 +33,14 @@ const og = p.images[0] ? await getImage({ src: p.images[0].image, width: 1200, f
       </aside>
     )}
   </div>
+  {instances.length > 0 && (
+    <section class="cv instances" aria-labelledby="h-instances">
+      <h2 id="h-instances">INSTANCES</h2>
+      <ol>{instances.map((x) => (
+        <li><span class="yr">{monthRange(x.start, x.end)}</span><span><strong>{x.city}</strong> · {x.event}{x.space && `, ${x.space}`}</span></li>
+      ))}</ol>
+    </section>
+  )}
   {p.images.length > 0 && (
     <div class="figures">
       {p.images.map((im) => (

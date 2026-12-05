@@ -163,8 +163,11 @@ for (const [id, p] of Object.entries(data.pages ?? {})) {
     url_label: clean(p.url_label),
     status: 'published',
     images,
+    instances: (p.instances ?? [])
+      .map((x) => ({ start: clean(x.start), end: clean(x.end), city: clean(x.city), event: clean(x.event), space: clean(x.space) }))
+      .filter((x) => x.start && x.city && x.event),
   }));
-  report.push(`progetto: ${id} (${images.length} immagini)`);
+  report.push(`progetto: ${id} (${images.length} immagini, ${(p.instances ?? []).length} istanze)`);
 }
 
 // ---------- testi di Research ----------
