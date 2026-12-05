@@ -3,7 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { Picture, getImage } from 'astro:assets';
 import Base from '../../../layouts/Base.astro';
-import { formats, years } from '../../../lib/format';
+import { edition, formats, years } from '../../../lib/format';
 import { SITE } from '../../../lib/site';
 
 export const getStaticPaths = (async () => {
@@ -54,7 +54,7 @@ const description = [w.alt || s.tagline, `${w.title}, from the series ${s.title}
     <figcaption>
       <span class="t">{w.title}</span>
       <span class="y">{w.year ?? years(s)}</span>
-      <span class="d">{w.medium || s.medium}<br>{formats(w.formats.length ? w.formats : s.formats)}<br>Edition of {s.edition}</span>
+      <span class="d">{w.medium || s.medium}<br>{formats(w.formats.length ? w.formats : s.formats)}<br>{edition(s.edition)}</span>
       {w.credit && (
         <span class="d credit">Source image: {w.source_url ? <a href={w.source_url} rel="noopener" target="_blank">{w.credit}</a> : w.credit}{s.credit_note && <><br>{s.credit_note}</>}</span>
       )}
