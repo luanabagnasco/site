@@ -7,7 +7,7 @@
   "ongoing": false,
   "location": "",
   "technique": "Algorithmic process on stellar spectra from the STIS Next Generation Spectral Library (Hubble Space Telescope, STScI/MAST)",
-  "medium": "Archival pigment print on Dibond",
+  "medium": "Archival Pigment Print on Dibond",
   "formats": [
     {
       "width": 60,
@@ -20,7 +20,13 @@
   "tagline": "The light of catalogue stars, bent by a matter made of their own absences.",
   "description": "Not all stars are alike. Most of us know a few because they are famous. The reality is that, although every star has a technical designation that identifies it, the vast majority remain anonymous to us, unknown. This work is based precisely on those stars.\n\nEach star in this series is identified by its technical designation, entirely devoid of romantic associations. A few examples: HD019308, BD+413306, G188-22. These are catalogue designations, gathered in a spectral library that serves as a reference archive. They are ordinary stars, in the old sense of the word: they belong to an order and stand in a row.\n\nAs it travels outward, the light from each star passes through its own atmosphere. The atmosphere acts as a kind of filter: some of the light makes it through, while some is absorbed by matter. What kind of matter? Hydrogen, calcium, sodium or iron, for example. Each of these elements is made up of atoms, which absorb only specific wavelengths.\n\nThe light emerging from the atmosphere carries traces of this process: wherever part of it has been absorbed, thin lines appear, corresponding to the missing wavelengths.\n\nThe light travels for years, sometimes for millennia, until it reaches an orbiting telescope, which captures it and analyses its spectrum, seeking to read the star from which it came. Above all, it reads what is missing. A star's spectrum is made up of these absences.\n\nFrom these absences, I have built a transparent matter. Each line becomes a veil, its thickness corresponding to the amount of missing light: a veil that crosses the image without ever closing it.\n\nThe star's light passes through it, divided into forty colours: where the matter gathers the light, it kindles into filaments; where it disperses it, darkness remains; along the folds, the light opens out into its colours, while the colours the star had absorbed arrive more faintly. The lines in the ultraviolet and infrared remain invisible, yet they determine the arrangement of all the others.\n\nThe spectrum tells us how much light arrives and what colour it is, but says nothing about how it moves. Quantity and colour belong to the star; the gesture of light belongs to my rule. Each work reveals the light of a star that does not know it is being observed, bent by its own absences.",
   "count_note": "",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "Each star in *Ordinary Stars* has a number instead of a name. From the lines where its light is missing I build a transparent matter, and let the star’s own light pass through it, bent by its own absences.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "cd-259286-a8iy",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "Each star in *Ordinary Stars* has a number instead of a name. From the lines where its light is missing I build a transparent matter, and let the star’s own light pass through it, bent by its own absences.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }

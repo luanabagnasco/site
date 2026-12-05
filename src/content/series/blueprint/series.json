@@ -7,7 +7,7 @@
   "ongoing": false,
   "location": "",
   "technique": "Algorithmic process",
-  "medium": "Archival pigment print",
+  "medium": "Archival Pigment Print",
   "formats": [
     {
       "width": 25,
@@ -20,7 +20,13 @@
   "tagline": "One ultraviolet photon, from the sky to the skin, drawn as a single white line.",
   "description": "Blueprints: how many of us have seen a work made using this technique, which relies on a photosensitive reaction to produce its characteristic white lines against a deep blue background? The technique was invented in 1842 by Sir John Herschel. Its story begins with his father, William Herschel: in 1800 he placed a thermometer beyond the red, where the eye could see nothing, and the mercury rose. A year later, in Jena, Johann Wilhelm Ritter looked beyond the violet and observed that silver chloride darkened there more rapidly than under any other colour. That light is ultraviolet. Every day, ultraviolet radiation crosses the sky and reaches our skin, while our eye, protected by its lens, allows it to pass without seeing it.\n\nPaul Klee wrote that art makes visible. In this series, I take that statement literally. I have written an algorithm that follows a single photon on its journey from the Sun to our skin along a Lévy flight: a random walk made up of long, straight crossings and dense clusters of tiny steps.\n\nEach image originates from a wavelength between 280 and 400 nanometres — the range corresponding to ultraviolet radiation within the electromagnetic spectrum — and the wavelength therefore determines the laws governing the journey: shorter wavelengths bounce through the sky many more times, and some are stopped before reaching the ground. The leaps grow progressively shorter until, within the skin, where light begins to act, the motion becomes infinitesimal and gathers into a knot. It is rather like throwing a small ball into an enormous funnel: at first it bounces around at random, here and there; then, little by little, its path narrows.\n\nThe path I trace is drawn in white against a blue field. The blue is the sky's blue — the same blue as in cyanotype, the process that gave blueprints their name.\n\nThe works have neither a top nor a bottom, and each bears its own wavelength in the title. The light remains beyond the threshold of the eye; what becomes visible is only its path, a journey that takes place every day, wherever light reaches, and that no one has ever seen.",
   "count_note": "",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "Every day ultraviolet light crosses the sky and reaches our skin, and no one sees it. In *Blueprint* I follow a single photon from the sun to the skin: one white line on a blue field, closing in a knot where the light begins to act.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "blueprint-03-344-lt6k",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "Every day ultraviolet light crosses the sky and reaches our skin, and no one sees it. In *Blueprint* I follow a single photon from the sun to the skin: one white line on a blue field, closing in a knot where the light begins to act.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }

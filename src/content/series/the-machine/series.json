@@ -10,17 +10,23 @@
   "medium": "Archival Pigment Print on Dibond",
   "formats": [
     {
-      "width": 80,
-      "height": 140,
+      "width": 140,
+      "height": 80,
       "unit": "cm"
     }
   ],
-  "edition": "5",
+  "edition": "5 + 1 AP",
   "works_total": 98,
   "tagline": "A photograph, eighty-three steps, and the path of a memory.",
   "description": "For a long time, I worked on my photographs by repeating the same gestures: duplicating the image, transforming it, rotating it, blending it with itself, starting again.\n\nI broke these specific gestures down into a grammar and programmed a machine to carry them out autonomously, deciding at each step what to do. One image after another. Each image, in turn, becomes the starting point for the next, creating a path, or a sequence.\n\nIt all begins with a photograph: a rock crossed by a fissure, a lichen. My machine then follows it through eighty-three steps within a single continuous grid. There is a starting point; then the texture dissolves, the image fades into black or is lost in white, or lights up again with a colour that was not visible in the photograph. Some forms run through the entire process; others emerge along the way and remain, while still others dissolve as they go.\n\nIt is the path of a memory: it begins with a real event, and each time that event returns, something is lost; a colour or a line changes. It continues to exist, but perhaps it has changed. The machine and the process add nothing that the photograph did not already contain. Complexity belongs to the world; memory is a reduction of it.",
   "count_note": "",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "I broke my studio gestures down into a grammar and wrote a machine that performs them by itself. Each panel follows one photograph for eighty-three steps: the path of a memory.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "the-machine-0070",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "I broke my studio gestures down into a grammar and wrote a machine that performs them by itself. Each panel follows one photograph for eighty-three steps: the path of a memory.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }
