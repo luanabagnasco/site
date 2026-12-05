@@ -17,5 +17,21 @@
       "alt": "A small white square panel with a black QR code, hung on a white textured wall",
       "caption": "*What Do You See?* Presenze/Risonanze, MAC Gallery (Milan, 2026)"
     }
+  ],
+  "instances": [
+    {
+      "start": "2026-12",
+      "end": "2027-01",
+      "city": "Venice",
+      "event": "The Observer",
+      "space": "Visioni Altre"
+    },
+    {
+      "start": "2026-05",
+      "end": "",
+      "city": "Milan",
+      "event": "Presenze/Risonanze",
+      "space": "MAC Gallery"
+    }
   ]
 }
