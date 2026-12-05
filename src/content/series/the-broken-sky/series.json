@@ -16,12 +16,17 @@
     },
     {
       "width": 50,
-      "height": 60,
+      "height": 55,
       "unit": "cm"
     },
     {
-      "width": 50,
-      "height": 100,
+      "width": 60,
+      "height": 50,
+      "unit": "cm"
+    },
+    {
+      "width": 100,
+      "height": 50,
       "unit": "cm"
     }
   ],
@@ -30,7 +35,13 @@
   "tagline": "Space telescope images of the sky, inverted and brought down to earth.",
   "description": "*The Broken Sky* starts from photographs taken by space telescopes: nebulae, clouds of gas and dust where stars form, light that left its source long before it reached the lens.\n\nI inverted those images and reworked their colours until the sky came down to earth. The black of space turns pale like paper, the stars become small dark marks, and the glowing gas settles into ochre, rust, pink and a cold blue, closer to soil, stone and water than to the night.\n\nWhat the telescope recorded as an immense distance becomes something near, fragile, almost geological. The sky cracks, and the oldest signal we can see arrives as a landscape.",
   "count_note": "",
+  "credit_note": "Original images reworked by the artist.",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "Photographs from space telescopes, inverted until the sky comes down to earth: the dark of space turns pale, the stars become small dark marks, and the nebulae read like soil, stone and water.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "thebrokensky-00005-supermassive-black-hole-4nyq",
@@ -44,8 +55,8 @@
       "location": "",
       "formats": [
         {
-          "width": 50,
-          "height": 60,
+          "width": 60,
+          "height": 50,
           "unit": "cm"
         }
       ],
@@ -149,8 +160,8 @@
       "location": "",
       "formats": [
         {
-          "width": 50,
-          "height": 100,
+          "width": 100,
+          "height": 50,
           "unit": "cm"
         }
       ],
@@ -158,11 +169,5 @@
       "credit": "ESA/Hubble & NASA",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "Photographs from space telescopes, inverted until the sky comes down to earth: the dark of space turns pale, the stars become small dark marks, and the nebulae read like soil, stone and water.",
-    "hashtags": ""
-  },
-  "credit_note": "Original images reworked by the artist."
+  ]
 }
