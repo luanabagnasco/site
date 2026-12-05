@@ -44,7 +44,7 @@ const structured = {
 };
 const description = [w.alt || s.tagline, `${w.title}, from the series ${s.title} by Luana Bagnasco.`].filter(Boolean).map((x) => x.replace(/\.?$/, '.')).join(' ');
 ---
-<Base title={`${w.title} — ${s.title}`} description={description} active="Work" image={og.src} structured={structured}>
+<Base title={`${w.title} — ${s.title}`} description={description} active="Work" image={og.src} imageAlt={w.alt || undefined} structured={structured}>
   <nav class="crumb" aria-label="Breadcrumb">
     <span><a href="/">WORK</a> / <a href={base}>{s.title.toUpperCase()}</a> /</span>
     <span>{index + 1} / {s.works.length}</span>

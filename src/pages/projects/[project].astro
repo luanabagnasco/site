@@ -17,7 +17,7 @@ const label = p.url_label || (p.url ? bareUrl(p.url) : '');
 const first = paragraphs(p.body)[0]?.replace(/\*/g, '');
 const og = p.images[0] ? await getImage({ src: p.images[0].image, width: 1200, format: 'jpg' }) : undefined;
 ---
-<Base title={p.title} description={first} active={p.nav_label} image={og?.src}>
+<Base title={p.title} description={first} active={p.nav_label} image={og?.src} imageAlt={p.images[0]?.alt || undefined}>
   <div class="two-col">
     <div class="prose">
       <p class="lbl">PROJECT</p>

@@ -34,7 +34,7 @@ const structured = {
 };
 const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years(s)}).`].filter(Boolean).join(' ');
 ---
-<Base title={s.title} description={description} active="Work" image={og.src} structured={structured}>
+<Base title={s.title} description={description} active="Work" image={og.src} imageAlt={cover.alt || undefined} structured={structured}>
   <div class="intro">
     <p class="lbl"><a href="/">WORK /</a></p>
     <h1>{s.title}</h1>

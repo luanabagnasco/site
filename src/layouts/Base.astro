@@ -26,19 +26,25 @@ interface Props {
   image?: string;
   /** Pagine da non indicizzare (404). */
   noindex?: boolean;
+  /** Testo alternativo dell'immagine di anteprima. */
+  imageAlt?: string;
   /** Dati strutturati (schema.org) da aggiungere, invisibili sulla pagina. */
   structured?: Record<string, unknown>;
 }
 
-const { title, description = SITE.claim, active, image, noindex = false, structured } = Astro.props;
+const { title, description = SITE.claim, active, image, imageAlt, noindex = false, structured } = Astro.props;
 const fullTitle = title ? `${title} — ${SITE.name}` : SITE.name;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Pagine senza immagine propria: la copertina della serie scelta per le anteprime.
 let preview = image;
+let previewAlt = imageAlt;
 if (!preview) {
   const s = await getEntry('series', SITE.previewSeries);
   const cover = s && (s.data.works.find((w) => w.cover) ?? s.data.works[0]);
-  if (cover) preview = (await getImage({ src: cover.image, width: 1200, format: 'jpg' })).src;
+  if (cover) {
+    preview = (await getImage({ src: cover.image, width: 1200, format: 'jpg' })).src;
+    previewAlt = cover.alt;
+  }
 }
 const ogImage = preview ? new URL(preview, Astro.site).href : undefined;
 ---
@@ -61,6 +67,7 @@ const ogImage = preview ? new URL(preview, Astro.site).href : undefined;
     <meta property="og:description" content={description}>
     <meta property="og:url" content={canonical.href}>
     {ogImage && <meta property="og:image" content={ogImage}>}
+    {ogImage && previewAlt && <meta property="og:image:alt" content={previewAlt}>}
     <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'}>
     {structured && <script type="application/ld+json" set:html={JSON.stringify(structured)} />}
   </head>
