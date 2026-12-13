@@ -1,9 +1,16 @@
 {
-  "bio": "Luana Bagnasco (b. 1975) is an Italian conceptual artist living and working in Chiasso, Switzerland. With a background in computer science and statistics, she integrates system-driven logic into a practice spanning computational photography, artist books, and custom rule-based processes.\nHer research is grounded in the theoretical framework The Architecture of a Choice (2025), which investigates entropy, light, and human perception across physical and informational systems.\nHer work has been exhibited in solo and group shows across Switzerland and Italy, in collaboration with galleries and independent curatorial platforms.",
+  "bio": "Luana Bagnasco (b. 1975) is an Italian conceptual artist living and working in Chiasso, Switzerland. With a background in computer science, she integrates system-driven logic into a practice spanning computational photography, artist books, and custom rule-based processes.\nHer research is grounded in the theoretical framework The Architecture of a Choice (2025), which investigates entropy, light, and human perception across physical and informational systems.\nHer work has been exhibited in solo and group shows across Switzerland and Italy, in collaboration with galleries and independent curatorial platforms.",
   "email": "studio@luanabagnasco.ch",
   "instagram": "https://www.instagram.com/luanabagnascoart",
   "status": "published",
   "exhibitions": [
+    {
+      "year": 2026,
+      "title": "The Observer",
+      "type": "group show",
+      "venue": "Visioni Altre",
+      "city": "Venice"
+    },
     {
       "year": 2026,
       "title": "DELTA Matter",
@@ -22,7 +29,7 @@
       "year": 2026,
       "title": "Metafore di Altrove",
       "type": "group show",
-      "venue": "VisioniAltre Gallery",
+      "venue": "Visioni Altre",
       "city": "Venice"
     },
     {
