@@ -13,7 +13,8 @@ export const getStaticPaths = (async () => {
 interface Props { entry: CollectionEntry<'series'> }
 const { entry } = Astro.props;
 const s = entry.data;
-const count = s.count_note || `${s.works_total} works`;
+// Il numero compare solo se la serie ha una riga sul numero (count_note): il totale da solo resta nei dati.
+const count = s.count_note;
 const meta = [s.location, s.technique].filter(Boolean).join(' · ');
 const cover = s.works.find((w) => w.cover) ?? s.works[0];
 const credits = [...new Set(s.works.map((w) => w.credit).filter(Boolean))];
@@ -39,7 +40,7 @@ const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years
     <p class="lbl"><a href="/">WORK /</a></p>
     <h1>{s.title}</h1>
     {s.description && <div class="text">{paragraphs(s.description).map((p) => <p set:html={inline(p)} />)}</div>}
-    <p class="lbl">{years(s)} · {count}</p>
+    <p class="lbl">{years(s)}{count && ` · ${count}`}</p>
     <p class="lbl">{formats(s.formats)} · {edition(s.edition)}</p>
     {meta && <p class="lbl">{meta}</p>}
     {credits.length > 0 && <p class="lbl">Source images: {credits.join('; ')}.{s.credit_note && ` ${s.credit_note}`}</p>}
