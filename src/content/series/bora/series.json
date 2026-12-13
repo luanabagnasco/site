@@ -24,8 +24,14 @@
   "works_total": 9,
   "tagline": "A compass rose on a windless day, and the wind that light invented.",
   "description": "At the end of the Molo Audace in Trieste there is a bronze compass rose. I photographed it in September, on an afternoon of full sun, when nothing moved: an instrument made for the winds, in the one hour the wind was missing.\n\nI came closer until all that was left of the rose was white stone, warm metal and light. Then I worked that light until the heat of the afternoon turned green, blue and cyan, and the white of the stone became a full black. The shapes stretched, lost their edges and began to move.\n\nBora is the wind of Trieste. On the sailors' compass rose the north-east was called Greco, or Bora. In these images it is the wind that was not there that day, and that the light invented: a current made only of the light that describes it.",
-  "count_note": "",
+  "count_note": "9 works",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "On a windless afternoon in Trieste I photographed the bronze compass rose at the end of the Molo Audace. In these images, the missing wind is made of light.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "bora-1",
@@ -117,11 +123,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "On a windless afternoon in Trieste I photographed the bronze compass rose at the end of the Molo Audace. In these images, the missing wind is made of light.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }

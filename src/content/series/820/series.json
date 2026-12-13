@@ -1,7 +1,7 @@
 {
   "title": "820",
   "cycle": "origins",
-  "order": 12,
+  "order": 6,
   "year_start": 2025,
   "year_end": null,
   "ongoing": false,
@@ -19,8 +19,14 @@
   "works_total": 10,
   "tagline": "Domestic light, eight minutes and twenty seconds old.",
   "description": "Sunlight takes about eight minutes and twenty seconds to reach the Earth. Every ray that enters a room left the sun before we could see it, and arrives from a moment that no longer exists at its source.\n\nI photographed this light where I live and work: on a carpet, on a wall, across the floor beneath a window, behind a plant. I looked at shadows and patches of light as traces of that interval, the geometry left by photons that set out minutes earlier.\n\nThe titles keep the hour and the place of an ordinary day: a February morning, an afternoon in Basel, later that Monday. In these interiors cosmic time and domestic space meet, and photographing them becomes a way of keeping something that has already gone.",
-  "count_note": "",
+  "count_note": "10 works",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "Sunlight takes about eight minutes and twenty seconds to reach us. In *820* I photographed it inside the rooms where I live and work: shadows and patches of light arriving from a moment already gone.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "820-low-a-clean-carpet-page-00001-mpti",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "Sunlight takes about eight minutes and twenty seconds to reach us. In *820* I photographed it inside the rooms where I live and work: shadows and patches of light arriving from a moment already gone.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }

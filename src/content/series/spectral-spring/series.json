@@ -19,8 +19,14 @@
   "works_total": 8,
   "tagline": "Treetops in Venice, their light rewritten in impossible colours.",
   "description": "*Spectral Spring* begins on a sunlit afternoon in Venice, crossing the Giardini della Biennale. I looked up, and between the treetops along the avenue the leaves were full of light.\n\nI kept that light and rewrote it. The sky closed into a black void, and the foliage moved toward colours no tree has: violet, crimson, cyan, a white that belongs to no season. The branches stayed, as pale lines running through the canopy, so the trees are still there even after their green is gone.\n\nWhat remains is the light the canopy held that day, carried into another register. The grove becomes an apparition against the dark, a spring seen in a spectrum the eye was never meant to read.",
-  "count_note": "",
+  "count_note": "8 works",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "Looking up through the treetops of the Giardini della Biennale in Venice, I kept the light held by the leaves and rewrote it: the sky turns black, and the foliage moves into colours no tree has.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "trees006-64qc",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "Looking up through the treetops of the Giardini della Biennale in Venice, I kept the light held by the leaves and rewrote it: the sky turns black, and the foliage moves into colours no tree has.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }
