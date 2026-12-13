@@ -19,8 +19,14 @@
   "works_total": 30,
   "tagline": "Two Progenitors joined into one body, with traits neither had alone.",
   "description": "The *Hybrids* are the third and last generation of Genesi. Each is born when two Progenitors meet. I join them by hand, one image inside the other, until they can no longer be told apart: the currents of one run through the folds of the other, and colours that came from two different skies have to live in the same body.\n\nWhat comes out carries traits of both parents and something neither of them had, new edges, new contrasts, a density of forms that grows out of the encounter itself. Some pairings give nothing; the others I keep.\n\nIn each Hybrid the whole genealogy is still present: the clear sky of the Seeds, the slow mutations of the Progenitors, my choice between them, and the mating that gives that light a body. The eye finds petals, tissues, creatures here, and keeps looking for them. Whether these forms are alive is decided there, between the image and whoever recognises it.\n\n*Genesi is a genealogy of light in three generations: Seeds, Progenitors, Hybrids.*",
-  "count_note": "",
+  "count_note": "30 works",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "A *Hybrid* is born when two Progenitors meet. I join them by hand until they can no longer be told apart, and keep the offspring that carry something neither parent had.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "hybrid008-escb",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "A *Hybrid* is born when two Progenitors meet. I join them by hand until they can no longer be told apart, and keep the offspring that carry something neither parent had.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }

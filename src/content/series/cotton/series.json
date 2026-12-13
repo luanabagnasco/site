@@ -19,8 +19,14 @@
   "works_total": 10,
   "tagline": "Trees beside Genoa's cotton warehouses, holding every moment of change at once.",
   "description": "The title comes from the place. Genoa's Magazzini del Cotone were built as general warehouses at the end of the nineteenth century, became a cotton depot in the century that followed, and today hold cinemas, shops and congress halls. The building has already gone through its change, and carries it on its surface for anyone to read.\n\nI photographed the trees nearby, from below, at night in December. Within a single walk they held every moment of that same change: branches still bare, with the bud waiting; canopies already full; and, on some limbs, both states at once, bare wood beside new leaves.\n\nIn the images the sky turns white and the leaves take on colours of their own, orange, violet, cobalt, while the branches stay legible. The building shows one transformation, complete. The trees keep the whole cycle together: the waiting, the arrival, and the threshold between them.",
-  "count_note": "",
+  "count_note": "10 works",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "The Magazzini del Cotone in Genoa have already been transformed. The trees beside them hold every stage of change at once: bare branches, waiting buds, full leaves.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "cotton00001-3sj9",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "The Magazzini del Cotone in Genoa have already been transformed. The trees beside them hold every stage of change at once: bare branches, waiting buds, full leaves.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }
