@@ -16,7 +16,7 @@ const s = entry.data;
 const { Content } = await render(entry);
 ---
 <Base title="Statement" description={firstSentence(entry.body ?? '')} active="Statement">
-  <article class="article">
+  <article class="article statement">
     <header class="top">
       <h1>Statement</h1>
       {s.epigraph && (
