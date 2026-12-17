@@ -37,9 +37,8 @@ const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years
 ---
 <Base title={s.title} description={description} active="Work" image={og.src} imageAlt={cover.alt || undefined} structured={structured}>
   <div class="intro">
-    <p class="lbl"><a href="/">WORK /</a></p>
+    <p class="lbl"><a href="/">WORK</a></p>
     <h1>{s.title}</h1>
-    {s.description && <div class="text">{paragraphs(s.description).map((p) => <p set:html={inline(p)} />)}</div>}
     <p class="lbl">{years(s)}{count && ` · ${count}`}</p>
     <p class="lbl">{formats(s.formats)} · {edition(s.edition)}</p>
     {meta && <p class="lbl">{meta}</p>}
@@ -55,4 +54,9 @@ const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years
       </li>
     ))}
   </ul>
+  {s.description && (
+    <div class="intro">
+      <div class="text">{paragraphs(s.description).map((p) => <p set:html={inline(p)} />)}</div>
+    </div>
+  )}
 </Base>
