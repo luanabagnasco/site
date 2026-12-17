@@ -63,6 +63,13 @@ main { display: flex; flex-direction: column; gap: clamp(36px, 6vw, 72px); flex:
 .works { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; align-items: start; margin: 0; padding: 0; list-style: none; }
 .works a { display: flex; flex-direction: column; gap: 12px; }
 .works img { width: 100%; }
+/* Testo della serie sulle prime due colonne della griglia, scheda tecnica nella terza. */
+.series-body { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; align-items: start; }
+.series-body .text { grid-column: 1 / 3; grid-row: 1; max-width: 680px; }
+.series-body .text p { font-size: var(--body); line-height: 1.65; }
+.series-body .text p + p { margin-top: 1em; }
+.series-body .specs { grid-column: 3; grid-row: 1; display: flex; flex-direction: column; gap: 12px; padding-top: 5px; }
+.series-body .specs:only-child { grid-column: 1 / -1; }
 
 /* ---------- opera ---------- */
 .crumb { display: flex; justify-content: space-between; gap: 16px; font: 12px var(--mono); color: var(--mute); letter-spacing: 0.06em; }
@@ -140,6 +147,8 @@ main { display: flex; flex-direction: column; gap: clamp(36px, 6vw, 72px); flex:
 /* ---------- larghezze ---------- */
 @media (max-width: 900px) {
   .covers, .works { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+  .series-body { grid-template-columns: 1fr; }
+  .series-body .text, .series-body .specs { grid-column: 1; grid-row: auto; }
 }
 @media (max-width: 700px) {
   .two-col, .figures, .cv section { grid-template-columns: 1fr; }
