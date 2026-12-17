@@ -22,6 +22,7 @@ const items = [
   <div class="id">
     <a class="name" href="/">{SITE.name}</a>
     <p class="claim">{SITE.claim}</p>
+    <p class="claim practice">{SITE.practice.map((w, i) => <>{i > 0 && <span aria-hidden="true"> | </span>}{w}</>)}</p>
   </div>
   <nav aria-label="Main">
     <ul>
