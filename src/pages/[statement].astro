@@ -15,10 +15,10 @@ const { entry } = Astro.props;
 const s = entry.data;
 const { Content } = await render(entry);
 ---
-<Base title="Statement" description={firstSentence(entry.body ?? '')} active="Statement">
+<Base title="Artist Statement" description={firstSentence(entry.body ?? '')} active="Artist Statement">
   <article class="article statement">
     <header class="top">
-      <h1>Statement</h1>
+      <h1>Artist Statement</h1>
       {s.epigraph && (
         <blockquote>
           <p><em set:html={`“${inline(s.epigraph)}”`} /></p>

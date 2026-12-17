@@ -14,7 +14,7 @@ const items = [
   { label: 'Work', href: '/' },
   ...projects.map((p) => ({ label: p.data.nav_label, href: `/projects/${p.id}/` })),
   ...(hasTexts ? [{ label: 'Research', href: '/research/' }] : []),
-  ...(hasStatement ? [{ label: 'Statement', href: '/statement/' }] : []),
+  ...(hasStatement ? [{ label: 'Artist Statement', href: '/statement/' }] : []),
   { label: 'About', href: '/about/' },
 ];
 ---
