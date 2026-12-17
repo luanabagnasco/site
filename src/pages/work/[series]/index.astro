@@ -37,13 +37,9 @@ const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years
 ---
 <Base title={s.title} description={description} active="Work" image={og.src} imageAlt={cover.alt || undefined} structured={structured}>
   <div class="intro">
-    <p class="lbl"><a href="/">WORK /</a></p>
+    <p class="lbl"><a href="/">WORK</a></p>
     <h1>{s.title}</h1>
-    {s.description && <div class="text">{paragraphs(s.description).map((p) => <p set:html={inline(p)} />)}</div>}
     <p class="lbl">{years(s)}{count && ` · ${count}`}</p>
-    <p class="lbl">{formats(s.formats)} · {edition(s.edition)}</p>
-    {meta && <p class="lbl">{meta}</p>}
-    {credits.length > 0 && <p class="lbl">Source images: {credits.join('; ')}.{s.credit_note && ` ${s.credit_note}`}</p>}
   </div>
   <ul class="works">
     {s.works.map((w, i) => (
@@ -55,4 +51,12 @@ const description = [s.tagline, `${s.title}, a series by Luana Bagnasco (${years
       </li>
     ))}
   </ul>
+  <div class="series-body">
+    <div class="specs">
+      <p class="lbl">{formats(s.formats)} · {edition(s.edition)}</p>
+      {meta && <p class="lbl">{meta}</p>}
+      {credits.length > 0 && <p class="lbl">Source images: {credits.join('; ')}.{s.credit_note && ` ${s.credit_note}`}</p>}
+    </div>
+    {s.description && <div class="text">{paragraphs(s.description).map((p) => <p set:html={inline(p)} />)}</div>}
+  </div>
 </Base>
