@@ -20,7 +20,13 @@
   "tagline": "Fifty-four plates on the threshold where noise becomes meaning.",
   "description": "The world is not extraordinary. Almost everything happens on the wide plain of the ordinary, where differences wear down and meaning sinks into background noise, while our attention goes to the peaks until we believe the exception is the rule. We do not prepare for the rare event because, for us, the world is Gaussian.\n\nThis book gathers that noise and looks for the threshold where disorder turns, to the eye, into meaning. I built four systems on models of matter and language from the first half of the twentieth century: a magnetic lattice held at the edge between order and agitation; filtered noise that becomes cloud or labyrinth depending on the frequencies it keeps; fields of rare events, where a single deviation outweighs all the ordinary ones together; and chains of probability that rewrite my own theoretical texts as language without intention. Each system works alone from a few rules, and I chose what stays in the volume and in what order.\n\nThe result is an atlas of fifty-four plates in black and white, a herbarium of specimens that existed before they were found. Turning its pages means crossing the routine of noise until the rare event appears and stays in memory. If a page seems to say something, that meaning belongs to the reader.",
   "count_note": "54 plates, 76 pages",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "The world is not extraordinary. Almost everything that happens is ordinary, and we hardly notice it. We remember the exceptions, until we start to believe they are the rule.\n\nI wrote four algorithms to make this book. Three of them work with the ordinary: one makes black and white patches, one makes clouds and labyrinths, one makes words that follow each other without meaning anything. The fourth looks for the exceptional: the one event, so rare and so large that it outweighs all the others.\n\nI chose fifty-four pages and put them in order. You turn them one after another, all ordinary, until the exception appears.\n\nIf a page seems to say something, that meaning is yours.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "cover",
@@ -32,6 +38,7 @@
       "medium": "",
       "technique": "",
       "location": "",
+      "formats": [],
       "social": true,
       "credit": "",
       "source_url": ""
@@ -46,6 +53,7 @@
       "medium": "",
       "technique": "",
       "location": "",
+      "formats": [],
       "social": true,
       "credit": "",
       "source_url": ""
@@ -60,6 +68,7 @@
       "medium": "",
       "technique": "",
       "location": "",
+      "formats": [],
       "social": true,
       "credit": "",
       "source_url": ""
@@ -74,6 +83,7 @@
       "medium": "",
       "technique": "",
       "location": "",
+      "formats": [],
       "social": true,
       "credit": "",
       "source_url": ""
@@ -88,6 +98,7 @@
       "medium": "",
       "technique": "",
       "location": "",
+      "formats": [],
       "social": true,
       "credit": "",
       "source_url": ""
@@ -102,15 +113,10 @@
       "medium": "",
       "technique": "",
       "location": "",
+      "formats": [],
       "social": true,
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "The world is not extraordinary. *The Entropic Book Vol. 1* gathers the noise of the ordinary in fifty-four plates in black and white, and waits for the rare event to appear.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }

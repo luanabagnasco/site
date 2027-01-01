@@ -24,7 +24,7 @@
   "status": "published",
   "social": {
     "enabled": true,
-    "text": "Each star in *Ordinary Stars* has a number instead of a name. From the lines where its light is missing I build a transparent matter, and let the star’s own light pass through it, bent by its own absences.",
+    "text": "We only know a few stars, the famous ones. All the others are just codes in a catalogue: ordinary stars, standing in a row. This work is dedicated to them.\n\nWhen we observe a star from afar, we are not seeing all of its light. Some of it is lost, absorbed by the star's own atmosphere. We know what is missing because the chemical analysis of its light shows gaps. I wrote an algorithm that turns these gaps into form and colour.\n\nThe data belongs to the star; the form belongs to me.\n\nEach work holds the light of a star that does not know it is being observed.\n\n*Ordinary Stars* is part of Cosmogonia, my journey into invisible light.",
     "hashtags": ""
   },
   "works": [
