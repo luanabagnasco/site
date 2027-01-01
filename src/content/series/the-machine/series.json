@@ -24,7 +24,7 @@
   "status": "published",
   "social": {
     "enabled": true,
-    "text": "I broke my studio gestures down into a grammar and wrote a machine that performs them by itself. Each panel follows one photograph for eighty-three steps: the path of a memory.",
+    "text": "For a long time I worked on my photographs by repeating the same gestures: copy the image, rotate it, blend it with itself, start again.\n\nThen I built a machine: a program I wrote that repeats those gestures on its own and decides, at every step, what to do next.\n\nEach work starts from one photograph: a rock, a lichen. You can see it in the first frame. From there the machine changes it eighty-three times, and every image is born from the one before. Something is lost, something stays, a colour appears.\n\nIt is how memory works: every time we go back to something that happened, it has changed a little.",
     "hashtags": ""
   },
   "works": [

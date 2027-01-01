@@ -20,7 +20,13 @@
   "tagline": "What a sky's light determines, and what it leaves possible.",
   "description": "I photograph the sky wherever I go, and I treat each photograph as data. In *Reticoli* my code asks every point of a sky the same question: which is the easiest way down to the bottom edge of the image, if darkness is easy and light is costly?\n\nWhere the light in the photograph changes, each point has only one easiest way down. These paths join one another, first into branches, then into rivers, like water draining a valley. They appear as black lines, and the sky decides every one of them.\nWhere the sky is uniform, there is no single easiest way: many paths are equally good, and the light no longer chooses between them. There the rule draws all of them, side by side, and they become a grey hatching. This grey is the only place where the rule itself becomes visible, because the sky has nothing left to say.\nWhen a large uniform area has to drain through a narrow passage, the paths press together so tightly that they merge into solid black.\nThe brightest light, which every path avoids, stays white.\n\nNothing is left to chance: the same photograph always gives the same network. Each work divides a sky into what its light determines and what it leaves possible.",
   "count_note": "",
+  "credit_note": "",
   "status": "published",
+  "social": {
+    "enabled": true,
+    "text": "Around 1639 an English astronomer looked through his telescope and saw thin lines across the view. A spider had spun its web inside. That accident led to the reticle, the fine net of threads astronomers used to measure the sky. In Italian it is called *reticolo*; more than one, *reticoli*.\n\nI wrote an algorithm that weaves a net from my photographs of the sky. Every point of the image looks for the easiest way down, through the dark areas and away from the light. The paths meet and join, like streams becoming rivers.\n\nWhere the sky is all the same, no way is easier than another. There the algorithm draws them all, side by side, and they become grey.\n\nNothing is left to chance: the same sky always weaves the same net.",
+    "hashtags": ""
+  },
   "works": [
     {
       "key": "reticoli-7777",
@@ -112,11 +118,5 @@
       "credit": "",
       "source_url": ""
     }
-  ],
-  "social": {
-    "enabled": true,
-    "text": "Every point of a sky photograph looks for the easiest way down. Where the light speaks, the paths become rivers; where it falls silent, my rule draws all the possible paths side by side, in grey.",
-    "hashtags": ""
-  },
-  "credit_note": ""
+  ]
 }

@@ -24,7 +24,7 @@
   "status": "published",
   "social": {
     "enabled": true,
-    "text": "Every day ultraviolet light crosses the sky and reaches our skin, and no one sees it. In *Blueprint* I follow a single photon from the sun to the skin: one white line on a blue field, closing in a knot where the light begins to act.",
+    "text": "We all know ultraviolet light from its effects: it tans us, it burns us. It reaches our skin every day, and no one has ever seen it, because our eyes can't.\n\nI wrote an algorithm that follows a single particle of this light on its way from the sun to our skin. It bounces around the sky at random, then its steps get smaller and smaller, until it reaches the skin and tangles into a knot. The white line is its path.\n\nThe blue is the blue of the sky, and a homage to cyanotype, the old printing process that used ultraviolet light to draw white lines on blue paper: the original blueprints.\n\nEach work is one journey, the kind that happens every day, everywhere, without anyone noticing.\n\n*Blueprint* is part of Cosmogonia, my journey into invisible light.",
     "hashtags": ""
   },
   "works": [
